@@ -326,11 +326,33 @@ header,main,footer{width:92%}header .brand{font-size:14px;gap:6px;letter-spacing
 .point12 h3,.card12 h3,.year12 h1,.year12 h2,.near12 li,.rail12 a,.go12,.digest12 li,.digest12 li div{text-align:left;word-spacing:normal}.rail12 a{text-align:center}.near12 ol{padding:0;list-style:none}.near12 li{margin:0}.near12 li a{display:grid;grid-template-columns:64px minmax(0,1fr) 22px;gap:16px;align-items:center;padding:13px 18px;border-top:1px solid var(--line);text-decoration:none;font:500 16px/1.55 system-ui,sans-serif;color:var(--ink)}.near12 li strong{font:600 21px/1.4 Georgia,serif;color:var(--vino)}.near12 li em{display:block;font:400 14px/1.5 system-ui,sans-serif;color:#5e6e78}.near12 li a:hover,.near12 li a[aria-current]{background:#f7f4ec}.near12 li a[aria-current]{border-inline-start:3px solid var(--vino)}.near12 li svg{width:18px}.portrait12 img[hidden],.portrait12:has(img[hidden]){display:none!important}
 @media(max-width:760px){.year12 .sections8{display:flex;flex-wrap:wrap;gap:0 12px;justify-content:flex-start;margin:7px 0 14px}.year12 .sections8 a{flex:none;font-size:13px;padding:6px 0;min-height:34px;line-height:1.4;white-space:nowrap}.year12 .tabs12 a{padding-inline:0}.rail12 a{padding:0 4px;hyphens:auto;overflow-wrap:anywhere}.near12 li a{padding:12px 5px;gap:8px;grid-template-columns:50px minmax(0,1fr) 19px;font-size:14px}.near12 li strong{font-size:18px}.near12 li em{font-size:13px}}
 </style>
+<style>
+@media(min-width:1101px){#tabs{display:flex;flex-wrap:nowrap;gap:1px}#tabs button{font-size:clamp(13px,1.13vw,15px);padding-inline:clamp(3px,.46vw,8px);white-space:nowrap}}
+@media(max-width:1100px){#tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px}#tabs button{font-size:14px;white-space:normal;line-height:1.25;padding:9px 1px}}
+@media(max-width:620px){#tabs{grid-template-columns:repeat(3,minmax(0,1fr))}#tabs button{font-size:clamp(12px,3.2vw,14px);padding:7px 0}#tabs button:last-child{grid-column:1/-1}}
+.museum13,.preview13{--ink13:#173246;--line13:#e2dfd8;--paper13:#f5f3ee;--red13:#932d3b;color:var(--ink13)}
+.museum13{margin:auto;max-width:1170px}.museum13 h1,.museum13 h2,.museum13 h3,.preview13 h3,.piece13 strong{font-family:Georgia,serif;text-align:left;letter-spacing:-.023em;line-height:1.11;text-wrap:balance;font-weight:500}
+.museum13 h1{font-size:clamp(38px,4.8vw,66px);margin:9px 0 14px}.mIntro13,.bar13,.mh13{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.mIntro13 p{max-width:70ch;margin:0 0 5px;line-height:1.6;text-align:justify;hyphens:auto}.mIntro13>div:first-child{flex:1 1 490px}
+.mex13 a{display:inline-block;text-decoration:none;font-weight:600;background:var(--ink13);color:white;padding:12px 18px;border-radius:6px;font-size:15px}.mex13 a:hover{background:var(--red13)}
+.filter13{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:18px;padding:16px 20px 20px;border-block:1px solid var(--line13);margin:25px 0 6px;background:#faf9f6;align-items:end}.museum13 label{display:grid;gap:6px;font-size:14px;font-weight:600;min-width:0}.museum13 select{min-width:0;text-overflow:ellipsis;border-color:#dcd8d0;font-size:15px;height:45px;width:100%;color:var(--ink13);font-weight:500}
+.filter13 a,.bar13,.mh13 a{font-size:14px;font-weight:600}.filter13 a{line-height:45px}.bar13{margin:19px 0 16px}.grid13,.row13{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 21px;align-items:start}.row13{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.piece13{color:var(--ink13);text-decoration:none;display:block;min-width:0}.mat13{background:var(--paper13);border-radius:6px;overflow:hidden;aspect-ratio:1.09;display:flex;align-items:center;justify-content:center}.mat13 img{display:block;object-fit:contain;max-height:100%;max-width:100%;height:100%;width:100%;transition:transform .25s ease}
+.ticket13{padding:12px 1px 0;text-align:left}.ticket13 small{display:block;font:650 12px/1.35 system-ui,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--red13)}.ticket13 strong{display:block;font-size:clamp(19px,1.9vw,24px);margin:5px 0 6px}.ticket13 span{display:block;font:400 14px/1.5 system-ui;color:#4a606f}.piece13:hover strong,.piece13:focus-visible strong{color:var(--red13);text-decoration:underline;text-decoration-thickness:1px}
+.museum13 a:focus-visible,.preview13 a:focus-visible{outline:2px solid var(--red13);outline-offset:4px}.preview13{border-block:1px solid var(--line13);margin:24px 0 26px;padding:20px 0 24px}.preview13 .mh13 h3{font-size:clamp(23px,2.4vw,30px);margin:0}.mh13{margin-bottom:18px}.preview13 .mat13{height:clamp(125px,17vw,210px);aspect-ratio:auto}.row13 .ticket13 strong{font-size:20px}
+.museum13 .crumbs{margin:0}.museum13 .pageLine{margin:6px 0 18px;align-items:center;gap:8px}.exhibit13,.compare13{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,1fr);gap:clamp(26px,4vw,58px);align-items:start}.exhibit13 h1{font-size:clamp(34px,3.65vw,50px)}.exhibit13 .bullets{margin:14px 0 12px;padding-left:20px}.exhibit13 li,.compare13 p{font-size:16px;line-height:1.65;hyphens:auto;text-align:justify}.exhibit13 .cite{font-size:14px;margin:6px 0 16px}.museum13 .photo13{width:100%;max-width:none;margin:0}.museum13 .photo13 a{display:block;width:100%;background:var(--paper13);border-radius:7px;overflow:hidden}.museum13 .photo13 img{display:block;height:clamp(310px,38vw,520px);width:100%;max-height:none;object-fit:contain;background:none;cursor:zoom-in}.museum13 .photo13 figcaption,.rights13,.service13{font-size:13px;line-height:1.5;color:#536574;text-align:left;margin:9px 0}.rights13{margin-top:25px;border-top:1px solid var(--line13);padding:14px 0}
+.info13{margin:17px 0 10px;font-size:15px}.info13>div{display:grid;grid-template-columns:112px 1fr;gap:12px;border-top:1px solid var(--line13);padding:9px 0;line-height:1.45}.info13 dt{font-weight:600}.info13 dd{margin:0;overflow-wrap:anywhere}.service13 button{padding:2px 4px;color:#214c68;background:none;border:none;text-decoration:underline;font-size:13px}#angles13{display:flex;flex-wrap:wrap;gap:5px}#angles13 button{padding:6px 9px;font-size:13px}
+.compare13 section{min-width:0}.compare13 .photo13{margin-top:16px}.compare13 .photo13 img{height:clamp(220px,30vw,380px)}.compare13 h2{font-size:clamp(24px,2.8vw,34px)}.credits13 li{padding:15px 0;border-bottom:1px solid var(--line13)}.credits13 p{margin:6px 0;font-size:16px}
+@media(max-width:930px){.grid13{grid-template-columns:repeat(3,minmax(0,1fr))}.filter13{gap:10px;padding:12px}.preview13 .ticket13 strong{font-size:18px}.info13>div{grid-template-columns:94px 1fr;gap:9px}}
+@media(max-width:730px){.exhibit13,.compare13{grid-template-columns:minmax(0,1fr)}.filter13{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:17px}.filter13 a{text-align:center}.grid13{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}.museum13 .photo13 img{height:clamp(250px,74vw,390px)}.exhibit13{gap:15px}.row13{gap:12px}.mIntro13 p{font-size:16px}.museum13 select{padding-inline:6px;font-size:14px}.ticket13 small{font-size:11px}.mIntro13 small{letter-spacing:.09em}}
+@media(max-width:540px){.row13{display:flex;flex-direction:column}.row13 .piece13{display:grid;grid-template-columns:86px minmax(0,1fr);gap:14px;align-items:center;width:100%}.row13 .ticket13{padding:0}.row13 .mat13{height:86px}.row13 .ticket13 span{font-size:13px}.ticket13 strong{overflow-wrap:anywhere}.mh13{gap:6px}.grid13 .ticket13 span{font-size:13px}.museum13 .pageLine{flex-wrap:wrap}.bar13{font-size:13px}.filter13{padding:10px 8px}}
+@media print{.filter13,.mex13,.service13,#angles13{display:none}.piece13{break-inside:avoid}}
+.prompt13{border-inline-start:3px solid #b58c51;background:#faf7f0;padding:13px 19px;font-size:17px;margin:16px 0 10px;text-align:justify;hyphens:auto}.museum13 .compare13{margin-top:22px}
+@media(max-width:430px){.museum13 .filter13 select{font-size:13px}.mIntro13 small{display:block;font-size:11px;line-height:1.45}.mIntro13 h1{font-size:34px}.mIntro13 p{font-size:15px;line-height:1.48}}
+</style>
 </head><body><header id="inicio">
 <a class="brand" href="#periodizacion" aria-label="Historia del Perú, inicio"><svg width="41" height="41" viewBox="0 0 80 80" fill="currentColor" aria-hidden="true"><defs><path id="rayo" d="M35 2h10v9h6v7H41v5h-7V11h-5V6h6z"/></defs><use href="#rayo" transform="rotate(0 40 40)"/><use href="#rayo" transform="rotate(45 40 40)"/><use href="#rayo" transform="rotate(90 40 40)"/><use href="#rayo" transform="rotate(135 40 40)"/><use href="#rayo" transform="rotate(180 40 40)"/><use href="#rayo" transform="rotate(225 40 40)"/><use href="#rayo" transform="rotate(270 40 40)"/><use href="#rayo" transform="rotate(315 40 40)"/><path fill-rule="evenodd" d="M29 29h22v22H29zm6 6v10h10V35z" transform="rotate(45 40 40)"/></svg><span>Perú <i>/</i> Historia</span></a>
 <label class="searchbox"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="q" type="search" aria-label="Buscar en todas las etapas" placeholder="Buscar culturas, personajes o fechas…"></label>
 <div class="headlinks"><a href="#cronologia"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18M6 4v6m6 4v6m6-16v6"/><circle cx="6" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="18" cy="12" r="2"/></svg>Cronología</a><button id="saved" data-go="guardadas">Mis fichas</button></div></header>
-<dialog id="viewer" aria-label="Imagen ampliada"><div class="lightbar"><button type="button" id="zoomPhoto">Ampliar</button><button type="button" id="hidePhoto">Cerrar ×</button></div><div id="photoStage"></div><div id="photoCaption"></div></dialog><div id="notice" role="status"></div><main><nav id="tabs" aria-label="Etapas históricas"></nav><div id="page"></div><noscript>Activa JavaScript para consultar las fichas interactivas.</noscript></main><footer><a href="#referencias">Referencias bibliográficas</a>Edición del 28 de diciembre de 2026<a href="#inicio" onclick="window.scrollTo(0,0);return false">Volver al inicio ↑</a></footer><script>const DATA={
+<dialog id="viewer" aria-label="Imagen ampliada"><div class="lightbar"><button type="button" id="zoomPhoto">Ampliar</button><button type="button" id="hidePhoto">Cerrar ×</button></div><div id="photoStage"></div><div id="photoCaption"></div></dialog><div id="notice" role="status"></div><main><nav id="tabs" aria-label="Etapas históricas"></nav><div id="page"></div><noscript>Activa JavaScript para consultar las fichas interactivas.</noscript></main><footer><a href="#referencias">Referencias bibliográficas</a>Edición del 31 de diciembre de 2026<a href="#inicio" onclick="window.scrollTo(0,0);return false">Volver al inicio ↑</a></footer><script>const DATA={
  "records": [
   {
    "tab": 1,
@@ -627,7 +649,7 @@ header,main,footer{width:92%}header .brand{font-size:14px;gap:6px;letter-spacing
    "c": "La cerámica conserva otras pistas del trabajo artesanal. Esta botella tiene dos picos unidos por un puente.",
    "f": "En 1927, el equipo de Tello encontró más de 400 fardos funerarios en Wari Kayan.",
    "n": "En la década de 1920, Julio C. Tello y su equipo abrieron fardos funerarios. Al retirar las envolturas aparecieron mantos bordados que el clima seco había conservado durante siglos.",
-   "visual": "<figure><a href=\"https://images.metmuseum.org/CRDImages/ao/web-large/DP234684.jpg\"><img loading=\"lazy\" src=\"https://images.metmuseum.org/CRDImages/ao/web-large/DP234684.jpg\" alt=\"Botella de doble pico\" onerror=\"this.onerror=()=>this.hidden=true;this.src=this.parentElement.href\"></a><figcaption><a href=\"https://www.metmuseum.org/art/collection/search/308455\">Botella de doble pico</a> · 200 a. C. – 100 d. C. · Paracas · The Met · CC0</figcaption></figure>",
+   "visual": "<figure><a href=\"https://images.metmuseum.org/CRDImages/ao/web-large/DP234684.jpg\"><img loading=\"lazy\" src=\"imagenes/met-308455.jpg\" alt=\"Botella de doble pico\" onerror=\"this.onerror=()=>this.hidden=true;this.src=this.parentElement.href\"></a><figcaption><a href=\"https://www.metmuseum.org/art/collection/search/308455\">Botella de doble pico</a> · 200 a. C. – 100 d. C. · Paracas · The Met · CC0</figcaption></figure>",
    "refs": [
     [
      "Economía prehispánica",
@@ -778,7 +800,7 @@ header,main,footer{width:92%}header .brand{font-size:14px;gap:6px;letter-spacing
    "c": "Los ceramistas retrataron actividades de la vida cotidiana y escenas rituales.",
    "f": "El museo fecha la botella entre los siglos I y III. El auge de los centros regionales moche se sitúa aproximadamente entre los años 200 y 850. Las fechas describen fenómenos distintos.",
    "n": "Mira la pieza de perfil. El artista convirtió el casco de una embarcación en el cuerpo de un recipiente. Hoy podemos estudiar cómo representaba la navegación sin que se haya conservado la balsa original.",
-   "visual": "<figure><a href=\"https://images.metmuseum.org/CRDImages/ao/web-large/64.228.5.JPG\"><img loading=\"lazy\" src=\"https://images.metmuseum.org/CRDImages/ao/web-large/64.228.5.JPG\" alt=\"Botella con embarcación\" onerror=\"this.onerror=()=>this.hidden=true;this.src=this.parentElement.href\"></a><figcaption><a href=\"https://www.metmuseum.org/art/collection/search/308511\">Botella con embarcación</a> · Siglos I–III d. C. · Moche · The Met · CC0</figcaption></figure>",
+   "visual": "<figure><a href=\"https://images.metmuseum.org/CRDImages/ao/web-large/64.228.5.JPG\"><img loading=\"lazy\" src=\"imagenes/met-308511.jpg\" alt=\"Botella con embarcación\" onerror=\"this.onerror=()=>this.hidden=true;this.src=this.parentElement.href\"></a><figcaption><a href=\"https://www.metmuseum.org/art/collection/search/308511\">Botella con embarcación</a> · Siglos I–III d. C. · Moche · The Met · CC0</figcaption></figure>",
    "refs": [
     [
      "Economía prehispánica",
@@ -18100,6 +18122,270 @@ header,main,footer{width:92%}header .brand{font-size:14px;gap:6px;letter-spacing
    "2025",
    "Ley 32513. Presupuesto público para 2026.",
    "https://leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32513-TXM.pdf"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-e",
+   "Bottle with portrait head. Moche, 82.1.28.",
+   "https://www.metmuseum.org/art/collection/search/307472"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-f",
+   "Beaker with rattle. Lambayeque (Sicán), 1991.419.64.",
+   "https://www.metmuseum.org/art/collection/search/316433"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-g",
+   "Tunic. Wari, 1979.206.461.",
+   "https://www.metmuseum.org/art/collection/search/312671"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-h",
+   "Conopa (votive effigy). Inca, 1984.524.1.",
+   "https://www.metmuseum.org/art/collection/search/314823"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-i",
+   "Stirrup-spout bottle with monkey and snake. Cupisnique, 67.239.6.",
+   "https://www.metmuseum.org/art/collection/search/309509"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-j",
+   "Pectoral. Chavín, 1999.365.",
+   "https://www.metmuseum.org/art/collection/search/318334"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-k",
+   "Bowl with a metalworking scene. Nasca, 2022.255.",
+   "https://www.metmuseum.org/art/collection/search/656359"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-l",
+   "Double-chambered bottle with effigy figures. Vicús, 66.30.3.",
+   "https://www.metmuseum.org/art/collection/search/309386"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-m",
+   "Nose Ornament with Spiders. Salinar, 1979.206.1172.",
+   "https://www.metmuseum.org/art/collection/search/313364"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-n",
+   "Spout-and-bridge bottle with owl head. Virú, 1978.412.261.",
+   "https://www.metmuseum.org/art/collection/search/310705"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-o",
+   "Herder with llama. Recuay, 1978.412.146.",
+   "https://www.metmuseum.org/art/collection/search/310594"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-p",
+   "Stirrup-spout bottle with palace scene. Chimú, 1978.412.170.",
+   "https://www.metmuseum.org/art/collection/search/310619"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-q",
+   "Pair of Figures. Chancay, 1987.394.635, .636.",
+   "https://www.metmuseum.org/art/collection/search/698323"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-r",
+   "Ear ornament with winged runner. Moche, 66.196.41.",
+   "https://www.metmuseum.org/art/collection/search/309428"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-s",
+   "Nose ornament with spiders. Moche, 1979.206.1230.",
+   "https://www.metmuseum.org/art/collection/search/313405"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-t",
+   "Nose ornament. Moche, 1979.206.1228.",
+   "https://www.metmuseum.org/art/collection/search/313403"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-u",
+   "Drum. Nasca, 1978.412.111.",
+   "https://www.metmuseum.org/art/collection/search/310563"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-v",
+   "Double-spout bottle with shark. Nasca, 64.228.70.",
+   "https://www.metmuseum.org/art/collection/search/308571"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-w",
+   "Jar with flying figure (the Oculate Being). Paracas, 1974.122.",
+   "https://www.metmuseum.org/art/collection/search/309468"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-x",
+   "Tunic. Wari, 1980.564.1.",
+   "https://www.metmuseum.org/art/collection/search/314353"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-y",
+   "Feathered Panel. Wari, 1979.206.471.",
+   "https://www.metmuseum.org/art/collection/search/312681"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-z",
+   "Bottle with deity. Wari, 1978.412.116.",
+   "https://www.metmuseum.org/art/collection/search/310568"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-aa",
+   "Vessel with ritual scene. Recuay, 1978.412.153.",
+   "https://www.metmuseum.org/art/collection/search/310601"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-ab",
+   "Double-chambered bottle with mouse. Recuay, 66.30.2.",
+   "https://www.metmuseum.org/art/collection/search/309385"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-ac",
+   "Beaker with figure and Spondylus shell. Lambayeque (Sicán), 66.196.27.",
+   "https://www.metmuseum.org/art/collection/search/309414"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-ad",
+   "Beaker with heads and toads. Lambayeque (Sicán), 66.196.28.",
+   "https://www.metmuseum.org/art/collection/search/309415"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-ae",
+   "Plume. Lambayeque (Sicán), 66.196.46.",
+   "https://www.metmuseum.org/art/collection/search/309433"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-af",
+   "Spout-and-bridge bottle with funerary procession. Chimú, 63.226.12.",
+   "https://www.metmuseum.org/art/collection/search/308414"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-ag",
+   "Deer-shaped vessel. Chimú, 1978.412.160.",
+   "https://www.metmuseum.org/art/collection/search/310609"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-ah",
+   "Shield cover. Chimú, 66.196.44.",
+   "https://www.metmuseum.org/art/collection/search/309431"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-ai",
+   "Panel. Chancay, 1979.206.459.",
+   "https://www.metmuseum.org/art/collection/search/312669"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-aj",
+   "Female Figure. Chancay, 1979.206.933.",
+   "https://www.metmuseum.org/art/collection/search/313131"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-ak",
+   "Female Figure. Chancay, 1987.394.636.",
+   "https://www.metmuseum.org/art/collection/search/315684"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-al",
+   "Hand with beaker. Inca, 1979.206.1096.",
+   "https://www.metmuseum.org/art/collection/search/313289"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-am",
+   "Tumi (knife) with a talon. Inca, 1987.394.411.",
+   "https://www.metmuseum.org/art/collection/search/315486"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-an",
+   "Beaker with face. Inca, 1987.394.318.",
+   "https://www.metmuseum.org/art/collection/search/315363"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-ao",
+   "Nose ornament. Vicús, 1991.419.50.",
+   "https://www.metmuseum.org/art/collection/search/316419"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-ap",
+   "Mace head. Salinar, 1978.412.242.",
+   "https://www.metmuseum.org/art/collection/search/310686"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-aq",
+   "Bridge and Spout Bottle with Figure on Throne. Viru, 1979.205.11.",
+   "https://www.metmuseum.org/art/collection/search/312165"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-ar",
+   "Stirrup-spout bottle with fruits. Cupisnique, 1978.412.205.",
+   "https://www.metmuseum.org/art/collection/search/310654"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-as",
+   "Feline-shaped stirrup-spout bottle. Cupisnique, 1978.412.217.",
+   "https://www.metmuseum.org/art/collection/search/310662"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-at",
+   "Whistle. Cupisnique, 1992.60.4.",
+   "https://www.metmuseum.org/art/collection/search/316716"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-au",
+   "Stirrup-spout vessel with figure in a shell. Cupisnique, 67.239.5.",
+   "https://www.metmuseum.org/art/collection/search/309508"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-av",
+   "Arm bands. Chavín, 2003.274a, b.",
+   "https://www.metmuseum.org/art/collection/search/319265"
   ]
  ],
  "research": [
@@ -24488,10 +24774,1144 @@ header,main,footer{width:92%}header .brand{font-size:14px;gap:6px;letter-spacing
    }
   ],
   "ayacucho": "Plaza Mayor de Ayacucho"
- }
+ },
+ "museum": [
+  {
+   "id": 307472,
+   "title": "Botella retrato",
+   "c": 11,
+   "about": "Un mismo molde permitía hacer varios rostros. Los alfareros moche personalizaban las botellas con engobes rojos y crema.",
+   "observe": "Sigue el paño claro desde la frente hasta el nudo bajo la barbilla. ¿Qué rasgos están pintados y cuáles sobresalen del barro?",
+   "material": "Cerámica con engobe",
+   "dates": "500–800 d. C.",
+   "loc": "Costa norte",
+   "range": [
+    500,
+    800
+   ],
+   "type": "Cerámica",
+   "ref": 311,
+   "inventory": "82.1.28",
+   "image": "imagenes/met-307472.jpg",
+   "credit": "Gift of Henry G. Marquand, 1882",
+   "dim": {
+    "Depth": 17.780035,
+    "Height": 26.352552,
+    "Width": 16.192532
+   }
+  },
+  {
+   "id": 316433,
+   "title": "Vaso sonajero de oro",
+   "c": 18,
+   "about": "El fondo falso contiene piedritas que suenan cuando se mueve el recipiente. El vaso combina la función de contener líquido con la de producir sonido.",
+   "observe": "Localiza los recortes en forma de cruz que señalan la cámara inferior y las incrustaciones de turquesa más arriba.",
+   "material": "Oro, turquesa y resina",
+   "dates": "900–1100 d. C.",
+   "loc": "Costa norte",
+   "range": [
+    900,
+    1100
+   ],
+   "type": "Orfebrería y metal",
+   "ref": 312,
+   "inventory": "1991.419.64",
+   "image": "imagenes/met-316433.jpg",
+   "credit": "Jan Mitchell and Sons Collection, Gift of Jan Mitchell, 1991",
+   "dim": {
+    "Depth": 10.477521,
+    "Height": 15.875031,
+    "Width": 10.477521
+   }
+  },
+  {
+   "id": 312671,
+   "title": "Túnica de rostros escalonados",
+   "c": 17,
+   "about": "Los tejedores wari alteraban el ancho de los motivos a lo largo de una misma franja. La repetición podía transformar una cara en una figura casi abstracta.",
+   "observe": "Escoge una franja vertical y busca el punto en que cambia la proporción de los ojos y del perfil.",
+   "material": "Algodón y fibra de camélido",
+   "dates": "Siglos VII–IX d. C.",
+   "loc": "Perú",
+   "range": [
+    601,
+    900
+   ],
+   "type": "Textiles y plumas",
+   "ref": 313,
+   "inventory": "1979.206.461",
+   "image": "imagenes/met-312671.jpg",
+   "credit": "The Michael C. Rockefeller Memorial Collection, Bequest of Nelson A. Rockefeller, 1979",
+   "dim": {
+    "Height": 109.85522,
+    "Width": 101.600204
+   }
+  },
+  {
+   "id": 314823,
+   "title": "Conopa de piedra",
+   "c": 29,
+   "about": "La conopa es una pequeña figura votiva. En esta pieza, el tallado concentra el volumen del animal en un cuerpo compacto.",
+   "observe": "Busca la cavidad del lomo y compara su tamaño con el de la cabeza. ¿Qué partes del animal apenas se insinúan?",
+   "material": "Piedra",
+   "dates": "1400–1535 d. C.",
+   "loc": "Perú",
+   "range": [
+    1400,
+    1535
+   ],
+   "type": "Piedra",
+   "ref": 314,
+   "inventory": "1984.524.1",
+   "image": "imagenes/met-314823.jpg",
+   "credit": "Gift of William Kelly Simpson, in memory of the Honorable Nelson A. Rockefeller, 1984",
+   "dim": {
+    "Depth": 9.525019,
+    "Height": 6.350013,
+    "Width": 4.4450088
+   }
+  },
+  {
+   "id": 309509,
+   "title": "Botella de mono y serpiente",
+   "c": 4,
+   "about": "La figura cambia según el ángulo. Las patas del mono sentado también pueden leerse como el cuerpo moteado de una serpiente.",
+   "observe": "Sigue la hilera de círculos desde las patas hasta la cabeza y luego gira mentalmente la botella.",
+   "material": "Cerámica",
+   "dates": "1200–800 a. C.",
+   "loc": "Costa norte",
+   "range": [
+    -1200,
+    -800
+   ],
+   "type": "Cerámica",
+   "ref": 315,
+   "inventory": "67.239.6",
+   "image": "imagenes/met-309509.jpg",
+   "credit": "Harris Brisbane Dick and Fletcher Funds, 1967",
+   "dim": {
+    "Depth": 18.69,
+    "Height": 29.21,
+    "Weight": 0.8164746,
+    "Width": 16.21
+   }
+  },
+  {
+   "id": 318334,
+   "title": "Pectoral con aves en relieve",
+   "c": 3,
+   "about": "Una lámina de oro martillada forma el pectoral. Las perforaciones del centro sugieren que se fijaba a un soporte.",
+   "observe": "Compara ambos lados del eje vertical. Las cabezas de ave están dispuestas como reflejos en un espejo.",
+   "material": "Oro",
+   "dates": "800–500 a. C.",
+   "loc": "Perú",
+   "range": [
+    -800,
+    -500
+   ],
+   "type": "Orfebrería y metal",
+   "ref": 316,
+   "inventory": "1999.365",
+   "image": "imagenes/met-318334.jpg",
+   "credit": "Jan Mitchell and Sons Collection, Gift of Jan Mitchell, 1999",
+   "dim": {
+    "Depth": 0.31750062,
+    "Height": 22.860046,
+    "Width": 23.495047
+   }
+  },
+  {
+   "id": 308078,
+   "title": "Borde textil con figuras y bastones",
+   "c": 5,
+   "about": "El fragmento conserva una secuencia de figuras sobre fondos alternos. Su formato estrecho corresponde al borde de una pieza textil mayor.",
+   "observe": "Observa cómo el color del fondo de un recuadro pasa a ocupar el cuerpo del personaje siguiente.",
+   "material": "Fibra de camélido",
+   "dates": "Siglos IV–III a. C.",
+   "loc": "Perú",
+   "range": [
+    -400,
+    -201
+   ],
+   "type": "Textiles y plumas",
+   "ref": 139,
+   "inventory": "33.149.43",
+   "image": "imagenes/met-308078.jpg",
+   "credit": "Gift of George D. Pratt, 1933",
+   "dim": {
+    "Depth": 48.26,
+    "Width": 10.16
+   }
+  },
+  {
+   "id": 656359,
+   "title": "Cuenco con escena de metalurgia",
+   "c": 6,
+   "about": "El alfarero convirtió el cuenco en un recinto amurallado. En el interior representó a una persona junto a un horno de fundición.",
+   "observe": "Compara los colores del muro por dentro y por fuera. Los sectores rojos y blancos intercambian sus posiciones.",
+   "material": "Cerámica con engobe",
+   "dates": "1–300 d. C.",
+   "loc": "Costa sur",
+   "range": [
+    1,
+    300
+   ],
+   "type": "Cerámica",
+   "ref": 317,
+   "inventory": "2022.255",
+   "image": "imagenes/met-656359.jpg",
+   "credit": "Purchase, Christian K. Kleinbub and Eric K. Kleinbub Gift, 2022",
+   "dim": {
+    "Diameter": 16.510033,
+    "Height": 8.8900175
+   }
+  },
+  {
+   "id": 309386,
+   "title": "Botella silbadora de dos cuerpos",
+   "c": 7,
+   "about": "Al inclinar este tipo de botella, el líquido pasa de una cámara a otra. El aire desplazado sale por un silbato alojado en la cabeza de la figura mayor.",
+   "observe": "Distingue el conducto inferior por donde circula el líquido del puente superior que une las dos partes.",
+   "material": "Cerámica con pigmento",
+   "dates": "100 a. C.–500 d. C.",
+   "loc": "Perú",
+   "range": [
+    -100,
+    500
+   ],
+   "type": "Cerámica",
+   "ref": 318,
+   "inventory": "66.30.3",
+   "image": "imagenes/met-309386.jpg",
+   "credit": "Gift of Nathan Cummings, 1966",
+   "dim": {
+    "Depth": 28.575058,
+    "Height": 21.272543,
+    "Width": 10.16002
+   }
+  },
+  {
+   "id": 313364,
+   "title": "Nariguera con telarañas",
+   "c": 9,
+   "about": "Hilos de oro forman una red muy fina alrededor de las arañas. La orfebrería reproduce tanto los animales como el tejido que fabrican.",
+   "observe": "Acércate al borde curvo. Los pequeños anillos y los espacios vacíos dan textura a la superficie.",
+   "material": "Oro",
+   "dates": "100 a. C.–200 d. C.",
+   "loc": "Costa norte",
+   "range": [
+    -100,
+    200
+   ],
+   "type": "Orfebrería y metal",
+   "ref": 319,
+   "inventory": "1979.206.1172",
+   "image": "imagenes/met-313364.jpg",
+   "credit": "The Michael C. Rockefeller Memorial Collection, Bequest of Nelson A. Rockefeller, 1979",
+   "dim": {
+    "Depth": 0.3,
+    "Height": 5.08,
+    "Width": 11.13
+   }
+  },
+  {
+   "id": 310705,
+   "title": "Botella con cabeza de búho",
+   "c": 10,
+   "about": "Los ojos rodeados de líneas bastan para sugerir un búho. La pintura en reserva protegía partes de la superficie para que conservaran un tono distinto.",
+   "observe": "Busca las alas. ¿Cómo reconoces al animal cuando el alfarero ha omitido casi todo su cuerpo?",
+   "material": "Cerámica",
+   "dates": "150 a. C.–500 d. C.",
+   "loc": "Costa norte",
+   "range": [
+    -150,
+    500
+   ],
+   "type": "Cerámica",
+   "ref": 320,
+   "inventory": "1978.412.261",
+   "image": "imagenes/met-310705.jpg",
+   "credit": "The Michael C. Rockefeller Memorial Collection, Gift of Arthur M. Bullowa, 1974",
+   "dim": {
+    "Depth": 15.24003,
+    "Height": 12.3825245,
+    "Width": 13.335027
+   }
+  },
+  {
+   "id": 310594,
+   "title": "Pastor con llama",
+   "c": 14,
+   "about": "Los artesanos de la sierra de Áncash reunieron una figura humana y un camélido en un solo volumen. En el lomo se abre una pequeña boca.",
+   "observe": "Compara el tamaño del tocado del personaje con el de la llama. ¿Qué elemento te llamó primero la atención?",
+   "material": "Cerámica con engobe",
+   "dates": "200–700 d. C.",
+   "loc": "Perú",
+   "range": [
+    200,
+    700
+   ],
+   "type": "Cerámica",
+   "ref": 321,
+   "inventory": "1978.412.146",
+   "image": "imagenes/met-310594.jpg",
+   "credit": "The Michael C. Rockefeller Memorial Collection, Gift of Nelson A. Rockefeller, 1969",
+   "dim": {
+    "Width": 10.16
+   }
+  },
+  {
+   "id": 310619,
+   "title": "Botella con escena de palacio",
+   "c": 19,
+   "about": "Los orfebres chimú trasladaron a la plata el asa estribo conocida en la cerámica. En la base crearon una pequeña escena arquitectónica.",
+   "observe": "Mira el espacio entre los muros y la posición de las figuras. ¿Por dónde se entraría al recinto?",
+   "material": "Plata",
+   "dates": "1000–1470 d. C.",
+   "loc": "Costa norte",
+   "range": [
+    1000,
+    1470
+   ],
+   "type": "Orfebrería y metal",
+   "ref": 322,
+   "inventory": "1978.412.170",
+   "image": "imagenes/met-310619.jpg",
+   "credit": "The Michael C. Rockefeller Memorial Collection, Gift of Nelson A. Rockefeller, 1969",
+   "dim": {
+    "Width": 11.13
+   }
+  },
+  {
+   "id": 698323,
+   "title": "Pareja de figuras",
+   "c": 21,
+   "about": "Las dos figuras chancay comparten una silueta, pero la distribución de los trazos del rostro y el cuerpo permite distinguirlas.",
+   "observe": "Compara las bandas que atraviesan los ojos y los dibujos del tocado antes de mirar los brazos.",
+   "material": "Cerámica con engobe",
+   "dates": "Siglos XII–XIV d. C.",
+   "loc": "Perú",
+   "range": [
+    1101,
+    1400
+   ],
+   "type": "Cerámica",
+   "ref": 323,
+   "inventory": "1987.394.635, .636",
+   "image": "imagenes/met-698323.jpg",
+   "credit": "Bequest of Jane Costello Goldberg, from the Collection of Arnold I. Goldberg, 1986",
+   "dim": {
+    "Height": 17.78
+   }
+  },
+  {
+   "id": 308408,
+   "title": "Botella con cabeza de zorro",
+   "c": 11,
+   "about": "El hocico se proyecta hacia delante y la cabeza ocupa casi todo el cuerpo de la botella. El asa estribo permite colocar el pico por encima de las orejas.",
+   "observe": "Fíjate en los dientes y en la transición entre la cara clara y los costados rojizos.",
+   "material": "Cerámica con engobe",
+   "dates": "500–800 d. C.",
+   "loc": "Costa norte",
+   "range": [
+    500,
+    800
+   ],
+   "type": "Cerámica",
+   "ref": 140,
+   "inventory": "63.226.6",
+   "image": "imagenes/met-308408.jpg",
+   "credit": "Gift of Nathan Cummings, 1963",
+   "dim": {
+    "Depth": 20.32004,
+    "Height": 31.750063,
+    "Width": 16.510033
+   }
+  },
+  {
+   "id": 308511,
+   "title": "Botella con embarcación",
+   "c": 11,
+   "about": "La decoración curva lleva una escena de navegación a la superficie de una botella. La imagen ofrece una pista sobre la presencia del mar en la vida moche.",
+   "observe": "Sigue el contorno de la embarcación bajo el asa. ¿Dónde termina el dibujo y empieza la forma del recipiente?",
+   "material": "Cerámica con engobe y pigmento",
+   "dates": "Siglos I–III d. C.",
+   "loc": "Perú",
+   "range": [
+    1,
+    300
+   ],
+   "type": "Cerámica",
+   "ref": 142,
+   "inventory": "64.228.5",
+   "image": "imagenes/met-308511.jpg",
+   "credit": "Gift of Mr. and Mrs. Nathan Cummings, 1964",
+   "dim": {
+    "Diameter": 16.192532,
+    "Height": 22.225044
+   }
+  },
+  {
+   "id": 309428,
+   "title": "Orejera del corredor alado",
+   "c": 11,
+   "about": "Piedras de colores y concha forman un mosaico sobre oro. El personaje lleva una bolsa y combina rasgos humanos con rasgos de ave.",
+   "observe": "Mira la dirección de las piernas y las alas. El movimiento se concentra dentro de un marco circular.",
+   "material": "Oro, turquesa, sodalita y concha",
+   "dates": "400–700 d. C.",
+   "loc": "Perú",
+   "range": [
+    400,
+    700
+   ],
+   "type": "Orfebrería y metal",
+   "ref": 324,
+   "inventory": "66.196.41",
+   "image": "imagenes/met-309428.jpg",
+   "credit": "Gift and Bequest of Alice K. Bache, 1966, 1977",
+   "dim": {
+    "Depth": 8.255016,
+    "Height": 9.525019,
+    "Width": 9.84252
+   }
+  },
+  {
+   "id": 313405,
+   "title": "Nariguera de arañas",
+   "c": 11,
+   "about": "El contraste entre oro, plata y otros materiales hace visibles varias arañas dispuestas en filas. El mismo motivo aparece en una nariguera salinar de la colección.",
+   "observe": "Compara la silueta de los cuerpos y la forma de las patas en las dos filas.",
+   "material": "Oro, plata, concha y piedra",
+   "dates": "200–900 d. C.",
+   "loc": "Costa norte",
+   "range": [
+    200,
+    900
+   ],
+   "type": "Orfebrería y metal",
+   "ref": 325,
+   "inventory": "1979.206.1230",
+   "image": "imagenes/met-313405.jpg",
+   "credit": "The Michael C. Rockefeller Memorial Collection, Bequest of Nelson A. Rockefeller, 1979",
+   "dim": {
+    "Depth": 0.63500124,
+    "Height": 6.6675,
+    "Width": 8.59
+   }
+  },
+  {
+   "id": 313403,
+   "title": "Nariguera de dos metales",
+   "c": 11,
+   "about": "La lámina central plateada y la orla dorada forman una media luna. El cambio de metal marca el contorno sin recurrir a la pintura.",
+   "observe": "Busca la abertura superior y observa cómo se repiten los motivos pequeños en el borde.",
+   "material": "Plata y oro",
+   "dates": "500–800 d. C.",
+   "loc": "Perú",
+   "range": [
+    500,
+    800
+   ],
+   "type": "Orfebrería y metal",
+   "ref": 326,
+   "inventory": "1979.206.1228",
+   "image": "imagenes/met-313403.jpg",
+   "credit": "The Michael C. Rockefeller Memorial Collection, Bequest of Nelson A. Rockefeller, 1979",
+   "dim": {
+    "Depth": 0.31750062,
+    "Height": 12.7,
+    "Width": 20.02
+   }
+  },
+  {
+   "id": 310563,
+   "title": "Tambor pintado",
+   "c": 6,
+   "about": "La cerámica forma la caja de resonancia. La abertura más ancha habría estado cubierta por una piel tensada sobre la que se tocaba el instrumento.",
+   "observe": "Busca la serpiente bajo la barbilla de la figura y sigue la curva del cuerpo pintado.",
+   "material": "Cerámica con engobe",
+   "dates": "100–400 d. C.",
+   "loc": "Costa sur",
+   "range": [
+    100,
+    400
+   ],
+   "type": "Cerámica",
+   "ref": 327,
+   "inventory": "1978.412.111",
+   "image": "imagenes/met-310563.jpg",
+   "credit": "The Michael C. Rockefeller Memorial Collection, Gift of Mr. and Mrs. Raymond Wielgus, 1964",
+   "dim": {
+    "Diameter": 25.4001,
+    "Height": 45.085
+   }
+  },
+  {
+   "id": 308571,
+   "title": "Botella de doble pico con tiburón",
+   "c": 6,
+   "about": "El animal marino aparece a ambos lados de la botella. Los artesanos nasca delimitaron con trazos oscuros las zonas de colores contrastantes.",
+   "observe": "Observa los puntos rojos de los dientes y la posición de las aletas respecto al puente entre los picos.",
+   "material": "Cerámica con engobe",
+   "dates": "1–400 d. C.",
+   "loc": "Perú",
+   "range": [
+    1,
+    400
+   ],
+   "type": "Cerámica",
+   "ref": 328,
+   "inventory": "64.228.70",
+   "image": "imagenes/met-308571.jpg",
+   "credit": "Gift of Mr. and Mrs. Nathan Cummings, 1964",
+   "dim": {
+    "Depth": 17.145035,
+    "Height": 17.145035,
+    "Width": 17.145035
+   }
+  },
+  {
+   "id": 308455,
+   "title": "Botella de doble pico",
+   "c": 5,
+   "about": "La vasija procede del valle de Ica. Un puente une las dos salidas y un pequeño volumen modelado rompe el perfil redondo del cuerpo.",
+   "observe": "Compara las aberturas con las de la botella nasca del tiburón. ¿Cómo cambia el lugar reservado a la decoración?",
+   "material": "Cerámica con engobe",
+   "dates": "200 a. C.–100 d. C.",
+   "loc": "Valle de Ica",
+   "range": [
+    -200,
+    100
+   ],
+   "type": "Cerámica",
+   "ref": 141,
+   "inventory": "63.232.46",
+   "image": "imagenes/met-308455.jpg",
+   "credit": "Gift of Nathan Cummings, 1963",
+   "dim": {
+    "Depth": 20.63754,
+    "Height": 16.510033,
+    "Width": 16.510033
+   }
+  },
+  {
+   "id": 309468,
+   "title": "Cántaro con figura voladora",
+   "c": 5,
+   "about": "Los colores se aplicaron después de cocer la vasija. La figura de grandes ojos ocupa una franja que rodea el cuerpo del cántaro.",
+   "observe": "Localiza primero los ojos redondos y sigue después las líneas que se alejan del rostro.",
+   "material": "Cerámica con pintura posterior a la cocción",
+   "dates": "350 a. C.–60 d. C.",
+   "loc": "Costa sur",
+   "range": [
+    -350,
+    60
+   ],
+   "type": "Cerámica",
+   "ref": 329,
+   "inventory": "1974.122",
+   "image": "imagenes/met-309468.jpg",
+   "credit": "Gift of Nathan Cummings, 1974",
+   "dim": {
+    "Depth": 20.955042,
+    "Height": 18.415037,
+    "Width": 20.955042
+   }
+  },
+  {
+   "id": 314353,
+   "title": "Túnica de rombos teñidos",
+   "c": 17,
+   "about": "El tejido de fibra de camélido conserva dibujos logrados mediante ataduras que protegían partes de la fibra durante el teñido.",
+   "observe": "Escoge un rombo y sigue el cambio de color hasta el siguiente. Compara el patrón con las bandas de la otra túnica wari.",
+   "material": "Fibra de camélido",
+   "dates": "Siglos VII–IX d. C.",
+   "loc": "Perú",
+   "range": [
+    601,
+    900
+   ],
+   "type": "Textiles y plumas",
+   "ref": 330,
+   "inventory": "1980.564.1",
+   "image": "imagenes/met-314353.jpg",
+   "credit": "Gift of Arthur M. Bullowa, 1980",
+   "dim": {
+    "Height": 91.75768,
+    "Width": 112.73
+   }
+  },
+  {
+   "id": 312681,
+   "title": "Panel de plumas",
+   "c": 17,
+   "about": "El panel pertenece a un conjunto de textiles de plumas de guacamayo del sur peruano. Las piezas se conservaron enrolladas dentro de grandes vasijas.",
+   "observe": "Compara el encuentro entre el azul y el amarillo en los cuatro campos. Las pequeñas plumas forman una superficie continua.",
+   "material": "Plumas sobre algodón y fibra de camélido",
+   "dates": "600–900 d. C.",
+   "loc": "Costa sur",
+   "range": [
+    600,
+    900
+   ],
+   "type": "Textiles y plumas",
+   "ref": 331,
+   "inventory": "1979.206.471",
+   "image": "imagenes/met-312681.jpg",
+   "credit": "The Michael C. Rockefeller Memorial Collection, Bequest of Nelson A. Rockefeller, 1979",
+   "dim": {
+    "Length": 80.01
+   }
+  },
+  {
+   "id": 310568,
+   "title": "Botella con divinidad",
+   "c": 17,
+   "about": "La figura frontal ocupa el cuerpo y los motivos se prolongan por el cuello. La organización de la imagen permite compararla con los tejidos wari.",
+   "observe": "Busca los elementos que aparecen a ambos lados del rostro y las líneas que suben hacia el pico.",
+   "material": "Cerámica con engobe",
+   "dates": "650–1000 d. C.",
+   "loc": "Perú",
+   "range": [
+    650,
+    1000
+   ],
+   "type": "Cerámica",
+   "ref": 332,
+   "inventory": "1978.412.116",
+   "image": "imagenes/met-310568.jpg",
+   "credit": "The Michael C. Rockefeller Memorial Collection, Purchase, Nelson A. Rockefeller Gift and Mrs. Carroll L. Cartwright Gifts, 1964",
+   "dim": {
+    "Depth": 9.525019,
+    "Height": 15.875031,
+    "Width": 9.525019
+   }
+  },
+  {
+   "id": 310601,
+   "title": "Vasija con escena ritual",
+   "c": 14,
+   "about": "El modelado de personajes convirtió la parte superior del recipiente en una escena. La pintura en reserva añadió detalles que hoy se conservan solo en parte.",
+   "observe": "Cuenta los personajes alrededor de la abertura y distingue cuáles miran hacia el centro.",
+   "material": "Cerámica con engobe",
+   "dates": "200–700 d. C.",
+   "loc": "Perú",
+   "range": [
+    200,
+    700
+   ],
+   "type": "Cerámica",
+   "ref": 333,
+   "inventory": "1978.412.153",
+   "image": "imagenes/met-310601.jpg",
+   "credit": "The Michael C. Rockefeller Memorial Collection, Purchase, Nelson A. Rockefeller Gift, 1966",
+   "dim": {
+    "Depth": 21.590044,
+    "Height": 20.955042,
+    "Width": 22.860046
+   }
+  },
+  {
+   "id": 309385,
+   "title": "Botella de dos cámaras con roedor",
+   "c": 14,
+   "about": "Una de las cámaras se convierte en el soporte del pequeño animal. La otra sostiene el pico por el que se accede al interior.",
+   "observe": "Sigue el recorrido de los trazos oscuros sobre el fondo claro y localiza el puente que une los cuerpos.",
+   "material": "Cerámica con engobe",
+   "dates": "200–700 d. C.",
+   "loc": "Perú",
+   "range": [
+    200,
+    700
+   ],
+   "type": "Cerámica",
+   "ref": 334,
+   "inventory": "66.30.2",
+   "image": "imagenes/met-309385.jpg",
+   "credit": "Gift of Nathan Cummings, 1966",
+   "dim": {
+    "Depth": 12.700026,
+    "Height": 15.24003,
+    "Width": 12.700026
+   }
+  },
+  {
+   "id": 309414,
+   "title": "Vaso con figura y concha de Spondylus",
+   "c": 18,
+   "about": "El rostro y el tocado se integran en el cuerpo del vaso de oro. La figura sostiene una concha marina representada en el mismo metal.",
+   "observe": "Observa las orejeras circulares y los relieves que sobresalen bajo el borde.",
+   "material": "Oro",
+   "dates": "900–1100 d. C.",
+   "loc": "Costa norte",
+   "range": [
+    900,
+    1100
+   ],
+   "type": "Orfebrería y metal",
+   "ref": 335,
+   "inventory": "66.196.27",
+   "image": "imagenes/met-309414.jpg",
+   "credit": "Gift and Bequest of Alice K. Bache, 1966, 1977",
+   "dim": {
+    "Diameter": 17.780035,
+    "Height": 25.400051
+   }
+  },
+  {
+   "id": 309415,
+   "title": "Vaso con rostros y sapos",
+   "c": 18,
+   "about": "La boca ancha y la base estrecha dejan un amplio espacio para las figuras en relieve. Rostros y sapos comparten la superficie dorada.",
+   "observe": "Gira mentalmente el vaso. ¿Qué motivos se repiten a la misma altura?",
+   "material": "Oro",
+   "dates": "900–1100 d. C.",
+   "loc": "Costa norte",
+   "range": [
+    900,
+    1100
+   ],
+   "type": "Orfebrería y metal",
+   "ref": 336,
+   "inventory": "66.196.28",
+   "image": "imagenes/met-309415.jpg",
+   "credit": "Gift and Bequest of Alice K. Bache, 1966, 1977",
+   "dim": {
+    "Depth": 11.747523,
+    "Height": 15.875031,
+    "Width": 11.747523
+   }
+  },
+  {
+   "id": 309433,
+   "title": "Pluma ornamental de oro",
+   "c": 18,
+   "about": "Esta pieza reproduce en metal el perfil de una pluma. Su silueta alargada permite distinguir la zona decorada de la parte inferior de sujeción.",
+   "observe": "Compara el ancho del extremo superior con la estrecha prolongación que queda abajo.",
+   "material": "Oro",
+   "dates": "900–1375 d. C.",
+   "loc": "Costa norte",
+   "range": [
+    900,
+    1375
+   ],
+   "type": "Orfebrería y metal",
+   "ref": 337,
+   "inventory": "66.196.46",
+   "image": "imagenes/met-309433.jpg",
+   "credit": "Gift and Bequest of Alice K. Bache, 1966, 1977",
+   "dim": {
+    "Depth": 0.31750062,
+    "Height": 17.145035,
+    "Width": 6.032512
+   }
+  },
+  {
+   "id": 308414,
+   "title": "Botella con cortejo funerario",
+   "c": 19,
+   "about": "Los personajes del cortejo se elevan sobre uno de los cuerpos de la botella. La escena se integra en el espacio que queda junto al puente y el pico.",
+   "observe": "Sigue la dirección del grupo y observa cómo la superficie oscura destaca sus siluetas.",
+   "material": "Cerámica",
+   "dates": "1100–1470 d. C.",
+   "loc": "Perú",
+   "range": [
+    1100,
+    1470
+   ],
+   "type": "Cerámica",
+   "ref": 338,
+   "inventory": "63.226.12",
+   "image": "imagenes/met-308414.jpg",
+   "credit": "Gift of Nathan Cummings, 1963",
+   "dim": {
+    "Depth": 9.84252,
+    "Height": 17.145035,
+    "Width": 21.590044
+   }
+  },
+  {
+   "id": 310609,
+   "title": "Recipiente en forma de venado",
+   "c": 19,
+   "about": "El cuerpo del animal funciona como recipiente de plata. La cabeza se proyecta hacia fuera y la abertura queda en el lomo.",
+   "observe": "Observa la cornamenta y compara su delicadeza con la forma compacta de las patas.",
+   "material": "Plata",
+   "dates": "1350–1470 d. C.",
+   "loc": "Costa norte",
+   "range": [
+    1350,
+    1470
+   ],
+   "type": "Orfebrería y metal",
+   "ref": 339,
+   "inventory": "1978.412.160",
+   "image": "imagenes/met-310609.jpg",
+   "credit": "The Michael C. Rockefeller Memorial Collection, Gift of Nelson A. Rockefeller, 1969",
+   "dim": {
+    "Depth": 19.68504,
+    "Height": 13.017526,
+    "Width": 8.26
+   }
+  },
+  {
+   "id": 309431,
+   "title": "Cubierta de escudo",
+   "c": 19,
+   "about": "La superficie circular de plata combina un centro saliente y bandas de relieve. El catálogo identifica la pieza como la cubierta de un escudo.",
+   "observe": "Parte del centro y cuenta las bandas concéntricas. ¿Qué dibujos cambian de dirección al acercarse al borde?",
+   "material": "Plata",
+   "dates": "1350–1470 d. C.",
+   "loc": "Costa norte",
+   "range": [
+    1350,
+    1470
+   ],
+   "type": "Orfebrería y metal",
+   "ref": 340,
+   "inventory": "66.196.44",
+   "image": "imagenes/met-309431.jpg",
+   "credit": "Gift and Bequest of Alice K. Bache, 1966, 1977",
+   "dim": {
+    "Depth": 1.9050038,
+    "Height": 34.29007,
+    "Width": 34.29007
+   }
+  },
+  {
+   "id": 312669,
+   "title": "Panel de algodón pintado",
+   "c": 21,
+   "about": "La tela sirve de soporte a la pintura. Los motivos se organizan en franjas que se pueden seguir de un extremo al otro.",
+   "observe": "Busca una figura que se repita y compara su orientación en dos filas contiguas.",
+   "material": "Algodón pintado",
+   "dates": "1100–1400 d. C.",
+   "loc": "Perú",
+   "range": [
+    1100,
+    1400
+   ],
+   "type": "Textiles y plumas",
+   "ref": 341,
+   "inventory": "1979.206.459",
+   "image": "imagenes/met-312669.jpg",
+   "credit": "The Michael C. Rockefeller Memorial Collection, Bequest of Nelson A. Rockefeller, 1979",
+   "dim": {
+    "Length": 151.1303,
+    "Width": 68.89764
+   }
+  },
+  {
+   "id": 313131,
+   "title": "Figura femenina de brazos extendidos",
+   "c": 21,
+   "about": "El modelado y el engobe distinguen el cuerpo claro de los detalles oscuros. La posición de los brazos caracteriza a muchas figuras conocidas como cuchimilcos.",
+   "observe": "Observa la gran altura de la pieza en la ficha y compárala con la pareja de figuras chancay.",
+   "material": "Cerámica con engobe",
+   "dates": "Siglos XII–XIV d. C.",
+   "loc": "Perú",
+   "range": [
+    1101,
+    1400
+   ],
+   "type": "Cerámica",
+   "ref": 342,
+   "inventory": "1979.206.933",
+   "image": "imagenes/met-313131.jpg",
+   "credit": "The Michael C. Rockefeller Memorial Collection, Bequest of Nelson A. Rockefeller, 1979",
+   "dim": {
+    "Depth": 16.51,
+    "Height": 63.5,
+    "Width": 34.62
+   }
+  },
+  {
+   "id": 315684,
+   "title": "Figura con tocado a rayas",
+   "c": 21,
+   "about": "Los trazos verticales del tocado se abren en abanico sobre la cabeza. En el cuerpo los diseños pintados siguen otra dirección.",
+   "observe": "Compara las marcas de las mejillas con las líneas que cruzan el pecho.",
+   "material": "Cerámica con engobe",
+   "dates": "Siglos XII–XIV d. C.",
+   "loc": "Perú",
+   "range": [
+    1101,
+    1400
+   ],
+   "type": "Cerámica",
+   "ref": 343,
+   "inventory": "1987.394.636",
+   "image": "imagenes/met-315684.jpg",
+   "credit": "Bequest of Jane Costello Goldberg, from the Collection of Arnold I. Goldberg, 1986",
+   "dim": {
+    "Depth": 7.620015,
+    "Height": 20.32004,
+    "Width": 15.24003
+   }
+  },
+  {
+   "id": 313289,
+   "title": "Mano que sostiene un vaso",
+   "c": 29,
+   "about": "Una mano y parte del antebrazo forman el soporte de un pequeño vaso. El alfarero convirtió en objeto el gesto de levantar una bebida.",
+   "observe": "Mira cómo los dedos se curvan sobre el vaso y busca el punto en que se separa el pulgar.",
+   "material": "Cerámica con engobe",
+   "dates": "1400–1535 d. C.",
+   "loc": "Perú",
+   "range": [
+    1400,
+    1535
+   ],
+   "type": "Cerámica",
+   "ref": 344,
+   "inventory": "1979.206.1096",
+   "image": "imagenes/met-313289.jpg",
+   "credit": "The Michael C. Rockefeller Memorial Collection, Bequest of Nelson A. Rockefeller, 1979",
+   "dim": {
+    "Depth": 13.97,
+    "Height": 26.1938,
+    "Width": 8.89
+   }
+  },
+  {
+   "id": 315486,
+   "title": "Tumi con garra",
+   "c": 29,
+   "about": "El cuchillo de bronce tiene un filo curvo, un mango estrecho y una garra en el extremo opuesto. El remate combina una forma animal con un utensilio.",
+   "observe": "Compara el ancho del filo con el largo del mango. Busca la curva de las uñas en la parte superior.",
+   "material": "Bronce con estaño",
+   "dates": "1400–1535 d. C.",
+   "loc": "Perú",
+   "range": [
+    1400,
+    1535
+   ],
+   "type": "Orfebrería y metal",
+   "ref": 345,
+   "inventory": "1987.394.411",
+   "image": "imagenes/met-315486.jpg",
+   "credit": "Bequest of Jane Costello Goldberg, from the Collection of Arnold I. Goldberg, 1986",
+   "dim": {
+    "Depth": 6.350013,
+    "Height": 17.145035,
+    "Width": 15.875031
+   }
+  },
+  {
+   "id": 315363,
+   "title": "Vaso de plata con rostro",
+   "c": 29,
+   "about": "El relieve del rostro sobresale de una superficie cilíndrica. La boca del vaso continúa por encima de la cara y alarga su perfil.",
+   "observe": "Busca la nariz vista de lado y las orejas dispuestas a distinta altura respecto al borde.",
+   "material": "Plata",
+   "dates": "1400–1535 d. C.",
+   "loc": "Costa central o sur",
+   "range": [
+    1400,
+    1535
+   ],
+   "type": "Orfebrería y metal",
+   "ref": 346,
+   "inventory": "1987.394.318",
+   "image": "imagenes/met-315363.jpg",
+   "credit": "Bequest of Jane Costello Goldberg, from the Collection of Arnold I. Goldberg, 1986",
+   "dim": {
+    "Depth": 7.620015,
+    "Height": 16.510033,
+    "Width": 5.08001
+   }
+  },
+  {
+   "id": 316419,
+   "title": "Nariguera con animales en relieve",
+   "c": 7,
+   "about": "La lámina semicircular de oro une dos figuras enfrentadas. Las protuberancias redondas del borde inferior hacen visible el trabajo de relieve.",
+   "observe": "Compara las dos mitades siguiendo el eje que pasa por la abertura superior.",
+   "material": "Oro",
+   "dates": "100 a. C.–500 d. C.",
+   "loc": "Perú",
+   "range": [
+    -100,
+    500
+   ],
+   "type": "Orfebrería y metal",
+   "ref": 347,
+   "inventory": "1991.419.50",
+   "image": "imagenes/met-316419.jpg",
+   "credit": "Jan Mitchell and Sons Collection, Gift of Jan Mitchell, 1991",
+   "dim": {
+    "Depth": 0.63500124,
+    "Height": 8.572517,
+    "Width": 11.112522
+   }
+  },
+  {
+   "id": 310686,
+   "title": "Cabeza de maza de piedra",
+   "c": 9,
+   "about": "La pieza de piedra conserva restos de pigmento. Sus salientes se distribuyen en bandas y dejan una abertura central para el mango.",
+   "observe": "Mira cómo se alternan los salientes de una fila a la siguiente.",
+   "material": "Piedra y pigmento",
+   "dates": "500–100 a. C.",
+   "loc": "Costa norte",
+   "range": [
+    -500,
+    -100
+   ],
+   "type": "Piedra",
+   "ref": 348,
+   "inventory": "1978.412.242",
+   "image": "imagenes/met-310686.jpg",
+   "credit": "The Michael C. Rockefeller Memorial Collection, Purchase, Nelson A. Rockefeller Gift, 1970",
+   "dim": {
+    "Depth": 8.572517,
+    "Height": 8.255016,
+    "Width": 8.255016
+   }
+  },
+  {
+   "id": 312165,
+   "title": "Botella con personaje en un trono",
+   "c": 10,
+   "about": "El personaje sentado forma un extremo del recipiente y el pico ocupa el otro. Un puente curvo une las dos zonas sobre una base rectangular.",
+   "observe": "Sigue el trazo escalonado de la base. ¿Cómo se adapta el diseño a las esquinas?",
+   "material": "Cerámica",
+   "dates": "Siglo II d. C.",
+   "loc": "Perú",
+   "range": [
+    101,
+    200
+   ],
+   "type": "Cerámica",
+   "ref": 349,
+   "inventory": "1979.205.11",
+   "image": "imagenes/met-312165.jpg",
+   "credit": "Gift of Arthur M. Bullowa, 1979",
+   "dim": {
+    "Height": 15.5575
+   }
+  },
+  {
+   "id": 310654,
+   "title": "Botella de frutos en relieve",
+   "c": 4,
+   "about": "Los frutos se reparten sobre el volumen redondo de la botella. Las formas vegetales modeladas se repiten alrededor de un asa estribo.",
+   "observe": "Compara los relieves más grandes con los pequeños y busca las líneas que separan cada fruto.",
+   "material": "Cerámica",
+   "dates": "1200–800 a. C.",
+   "loc": "Costa norte",
+   "range": [
+    -1200,
+    -800
+   ],
+   "type": "Cerámica",
+   "ref": 350,
+   "inventory": "1978.412.205",
+   "image": "imagenes/met-310654.jpg",
+   "credit": "The Michael C. Rockefeller Memorial Collection, Purchase, Nelson A. Rockefeller Gift, 1967",
+   "dim": {
+    "Depth": 22.860046,
+    "Height": 28.892557,
+    "Width": 22.860046
+   }
+  },
+  {
+   "id": 310662,
+   "title": "Botella en forma de felino",
+   "c": 4,
+   "about": "Las patas y la cabeza del felino se integran en la pared de la vasija. El asa se levanta desde el lomo y completa la silueta.",
+   "observe": "Busca el paso entre la curva de la espalda y el inicio del asa.",
+   "material": "Cerámica",
+   "dates": "1200–800 a. C.",
+   "loc": "Costa norte",
+   "range": [
+    -1200,
+    -800
+   ],
+   "type": "Cerámica",
+   "ref": 351,
+   "inventory": "1978.412.217",
+   "image": "imagenes/met-310662.jpg",
+   "credit": "The Michael C. Rockefeller Memorial Collection, Purchase, Nelson A. Rockefeller Gift, 1968",
+   "dim": {
+    "Depth": 20.96,
+    "Height": 23.1775,
+    "Width": 14.61
+   }
+  },
+  {
+   "id": 316716,
+   "title": "Silbato de cerámica",
+   "c": 4,
+   "about": "Este pequeño instrumento de barro tiene forma de ave. La cavidad interna y las perforaciones muestran que la cerámica también servía para producir sonido.",
+   "observe": "Compara el tamaño de las perforaciones con el de los ojos y distingue unas de otros.",
+   "material": "Cerámica",
+   "dates": "1200–500 a. C.",
+   "loc": "Perú",
+   "range": [
+    -1200,
+    -500
+   ],
+   "type": "Cerámica",
+   "ref": 352,
+   "inventory": "1992.60.4",
+   "image": "imagenes/met-316716.jpg",
+   "credit": "Gift of Conny and Fred Landmann, 1992",
+   "dim": {
+    "Depth": 3.1750064,
+    "Height": 5.08,
+    "Width": 3.8100076
+   }
+  },
+  {
+   "id": 309508,
+   "title": "Botella con figura en una concha",
+   "c": 4,
+   "about": "La escena combina una figura humana y una concha. Parte de la pintura se aplicó después de cocer la cerámica.",
+   "observe": "Observa cómo el borde de la concha enmarca el rostro y cómo se enlaza con el asa.",
+   "material": "Cerámica con engobe y pintura posterior a la cocción",
+   "dates": "1200–800 a. C.",
+   "loc": "Costa norte",
+   "range": [
+    -1200,
+    -800
+   ],
+   "type": "Cerámica",
+   "ref": 353,
+   "inventory": "67.239.5",
+   "image": "imagenes/met-309508.jpg",
+   "credit": "Harris Brisbane Dick and Fletcher Funds, 1967",
+   "dim": {
+    "Width": 19.05
+   }
+  },
+  {
+   "id": 319265,
+   "title": "Brazaletes de oro",
+   "c": 3,
+   "about": "Los artesanos repitieron rostros estilizados de felinos sobre bandas de oro. El dibujo se adapta a una superficie que rodeaba el brazo.",
+   "observe": "Busca los ojos y los colmillos. ¿Cómo cambia la lectura del dibujo al seguir la curva de la banda?",
+   "material": "Oro",
+   "dates": "800–500 a. C.",
+   "loc": "Perú",
+   "range": [
+    -800,
+    -500
+   ],
+   "type": "Orfebrería y metal",
+   "ref": 354,
+   "inventory": "2003.274a, b",
+   "image": "imagenes/met-319265.jpg",
+   "credit": "Purchase, Jan Mitchell Gift, 2003",
+   "dim": {
+    "Diameter": 6.985014,
+    "Height": 4.7625093
+   }
+  }
+ ]
 };
 const {records:R,list:L,photos:P,urls:U}=DATA;
-const tabs=['Periodización','Perú preincaico','Incaico','Virreinato','República','Culturas','Batallas y mapa','Referencias','Línea de tiempo'],slugs=['periodizacion','preincaico','incaico','virreinato','republica','culturas','batallas','referencias','linea'],panels=['Comparar etapas','Silva Santisteban','Pablo Macera','John Rowe','Luis G. Lumbreras','Jorge Basadre','Contreras y Cueto','Fuentes e historiografía','Guía del libro'];
+const tabs=['Periodización','Perú preincaico','Incaico','Virreinato','República','Culturas','Batallas y mapa','Referencias','Línea de tiempo','Museo'],slugs=['periodizacion','preincaico','incaico','virreinato','republica','culturas','batallas','referencias','linea','museo'],panels=['Comparar etapas','Silva Santisteban','Pablo Macera','John Rowe','Luis G. Lumbreras','Jorge Basadre','Contreras y Cueto','Fuentes e historiografía','Guía del libro'];
 const $=x=>document.getElementById(x),unique=x=>[...new Set(x)],esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;'),norm=x=>x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),slug=x=>norm(x).replace(/[^a-z0-9]+/g,'-').replace(/-$/,'');
 function links(a){return a.map(([n,u])=>'<a rel="noopener" target="_blank" href="'+esc(u)+'">'+esc(n)+' ↗</a>').join(' · ')}
 function fig(k){if(k.startsWith('<'))return k;let [u,l,a,c,b]=P[k];return '<figure><a target="_blank" rel="noopener" href="'+esc(l)+'"><img loading="lazy" src="'+esc(u)+'" alt="'+esc(k)+'" onerror="this.hidden=true"></a><figcaption>'+esc(k)+'</figcaption></figure>'}
@@ -24541,7 +25961,7 @@ return '<div class="coverpic c'+j+'"><img fetchpriority="high" src="'+src+'" alt
 }
 function home6(){
 return '<section id="panorama" aria-label="Lugares y escenas históricas">'+panorama(0)+'</section>'+
-'<div class="short7">'+refer('periodizacion/guia-del-libro','Índice del libro · 445 páginas')+refer('republica/gobiernos','Presidentes y juntas')+refer('incaico/gobernantes','Gobernantes incas')+'</div><section class="era6"><div class="line6"><h2>Explora por época</h2><a href="#periodizacion/comparar-etapas">¿Cómo se divide la historia? '+arrow+'</a></div><div class="epochs">'+eras6.map(([n,name,dates],i)=>{
+'<div class="short7">'+refer('periodizacion/guia-del-libro','Índice del libro · 445 páginas')+refer('republica/gobiernos','Presidentes y juntas')+refer('incaico/gobernantes','Gobernantes incas')+refer('museo','Museo · '+M13.length+' piezas')+'</div><section class="era6"><div class="line6"><h2>Explora por época</h2><a href="#periodizacion/comparar-etapas">¿Cómo se divide la historia? '+arrow+'</a></div><div class="epochs">'+eras6.map(([n,name,dates],i)=>{
 let k=R[[6,42,62,87][i]].visual;
 return '<a href="#'+slugs[i+1]+'"><div class="crop"><img src="'+visualURL(k)+'" alt=""></div><div><small>'+dates+'</small><strong>'+name+'</strong>'+arrow+'</div></a>'}).join('')+'</div></section>'+trail()
 }
@@ -24596,7 +26016,7 @@ const periods7=[
 function overview7(t){
  let age=slugs[t],items=R.filter(x=>x.tab===t),nav=[['cronologia/'+age,'Cronología de esta época']];
  nav.unshift(['linea/'+[0,-2500,1450,1572,1821][t],'Línea de tiempo por año']);if(t===3)nav.push(['linea/virreyes','Virreyes del Perú'],['linea/reyes','Reyes de España']);if(t===4)nav.push(['linea/tratados','Tratados y acuerdos'],['linea/instituciones','Instituciones']);if(t===1)nav.push(['culturas','Culturas y sitios'],['culturas/comparar','Comparar culturas']);
- if(t===2)nav.push(['incaico/gobernantes','Gobernantes incas y sus obras']);
+ if(t===2)nav.push(['incaico/gobernantes','Gobernantes incas y sus obras'],['museo/incas','Museo inca']);if(t===1)nav.push(['museo','Museo de arte andino']);
  if(t===3)nav.push(['batallas','Batallas y campañas']);
  if(t===4)nav.push(['republica/gobiernos','Presidentes y juntas'],['republica/comparar/49/57','Comparar gobiernos'],['batallas/guerra-del-pacifico','Guerra del Pacífico en el mapa']);
  return '<div class="overview7"><small>'+group(t).length+' periodos y temas · '+items.length+' fichas</small><h1>'+tabs[t]+'</h1><p class="note">'+notes[t]+'</p><div class="short7">'+nav.map(a=>refer(...a)).join('')+'</div><ul class="stages7">'+group(t).map((g,i)=>{
@@ -24648,7 +26068,7 @@ function connect7(){
  $('age6').onchange=()=>{$('period7').innerHTML=options7(+$('age6').value,'');filter()};$('period7').onchange=filter;$('theme7').onchange=filter;$('word6').oninput=filter}
 }
 
-function connect6(){connect7();connect12();if($('seek8')){const search=()=>$('leafList8').innerHTML=leafResults8($('seek8').value,$('range8').value);$('seek8').oninput=search;$('range8').onchange=search}
+function connect6(){connect13();connect7();connect12();if($('seek8')){const search=()=>$('leafList8').innerHTML=leafResults8($('seek8').value,$('range8').value);$('seek8').oninput=search;$('range8').onchange=search}
 if($('cultureA')){let change=()=>go('culturas/comparar/'+$('cultureA').value+'/'+$('cultureB').value);$('cultureA').onchange=change;$('cultureB').onchange=change}
 if($('findGov')){const target=document.querySelector('.shelf8').dataset.directory;lookup8(target==='all'?L:L.filter(x=>x.cat===L[+target-1].cat))}
 }
@@ -24686,10 +26106,10 @@ if(r.title==='Ciudades mayas')return citation('Samaniego Revatta, 2019, pp. 139�
 const [i,j]=r.p.split('-').map(Number),page=x=>x-(x>=143?4:5),ref=i+(j||0)>0?'Samaniego Revatta, 2019, '+(j?'pp. ':'p. ')+page(i)+(j?'–'+page(j):''):'';
 return citation(ref+(r.tab===1&&i>=41&&i<=109||r.tab===2?'; Contreras, 2008':r.tab===3&&i>=181&&i<221?'; Contreras, 2009':r.tab===3&&i>=221&&i<238?'; Contreras, 2010':r.title.includes('memoria')&&r.d.startsWith('2003')?'; CVR, 2003a':r.tab===4&&i<352?'; Contreras & Cueto, 2018':''))}
 function switcher(pairs,idx=0){return '<div class="switcher"><div class="flow">'+pairs.map(([title],i)=>'<button type="button" data-switch="'+i+'" aria-pressed="'+(i===idx)+'">'+title+'</button>').join('')+'</div>'+pairs.map(([,body],i)=>'<div class="pane" '+(i===idx?'':'hidden')+'>'+body+'</div>').join('')+'</div>'}
-function bib(a,b){if(a==='hito'&&/^\d+$/.test(b)&&R[+b-1])return bibliography7(+b);let docs=L.flatMap(x=>x.additional?[x,{...x,doc:x.additional}]:x.doc?[x]:[]);if(b)docs.sort((x,y)=>(y.id===+b)-(x.id===+b));
+function bib(a,b){if(a==='museo')return credits13(b);if(a==='hito'&&/^\d+$/.test(b)&&R[+b-1])return bibliography7(+b);let docs=L.flatMap(x=>x.additional?[x,{...x,doc:x.additional}]:x.doc?[x]:[]);if(b)docs.sort((x,y)=>(y.id===+b)-(x.id===+b));
 let rs=H.slice().sort((a,b)=>a[0].localeCompare(b[0],'es')||a[1].localeCompare(b[1],'es'));
 const all=unique(R.flatMap(r=>r.refs.map(z=>z[1]))).filter(u=>!H.some(h=>h[3]===u));
-return '<small>Biblioteca de consulta</small><h1>Referencias bibliográficas</h1><p class="note">Las citas del texto siguen el sistema autor–año. Las páginas corresponden a la numeración impresa de Samaniego. «s. f.» indica una referencia sin fecha confirmada. Las fotografías y los mapas tienen créditos independientes.</p>'+switcher([
+return '<small>Biblioteca de consulta</small><h1>Referencias bibliográficas</h1><div class="short7"><a href="#referencias/museo">Museo · Fichas y créditos de las piezas</a></div><p class="note">Las citas del texto siguen el sistema autor–año. Las páginas corresponden a la numeración impresa de Samaniego. «s. f.» indica una referencia sin fecha confirmada. Las fotografías y los mapas tienen créditos independientes.</p>'+switcher([
 ['Libros y documentos ('+rs.length+')','<div class="bookfilter7"><input id="findBook7" type="search" aria-label="Buscar en las referencias" placeholder="Buscar por autor, fecha o título"><span role="status" id="bookCount7">'+rs.length+' referencias</span></div><div id="books7" class="biblio">'+rs.map(([author,date,title,url])=>'<p>'+esc(author)+(author.endsWith('.')?'':'.')+' ('+date+'). <em>'+esc(title)+'</em> '+(url?links([['Consultar',url]]):'Edición impresa.')+'</p>').join('')+'</div>'],
 ['Documentos de gobierno ('+docs.length+')','<p class="note">Selección de la Biblioteca del Congreso. Una ley, su publicación y el inicio efectivo del mandato pueden tener fechas diferentes.</p>'+docs.map(x=>'<div class="docrow"><section><small>'+x.dates+'</small><h3>'+x.name+'</h3>'+links([x.doc])+'</section>'+goBtn('Ver mandato',govURL(x))+'</div>').join('')],['Archivo comentado ('+study.length+')',study.map(x=>'<a class="toc" href="#'+evURL(x.r)+'"><small>'+R[x.r-1].d+'</small><strong>'+x.title+'</strong><span>→</span></a>').join('')],['Lecturas complementarias','<p>Catálogos, documentos y estudios relacionados con los temas de cada capítulo.</p>'+ordered(all.map(u=>{const r=R.find(x=>x.refs.some(z=>z[1]===u));return links([[r.title+' · '+u.split('/')[2],u]])}))+links([['Catálogo de recursos del proyecto',base]])],
 ['Créditos visuales',coverCredits()+'<p>Las imágenes de personajes y escenas pueden ser representaciones posteriores. Los mapas modernos sirven para localizar los hechos. Los enlaces permiten consultar los datos originales y las condiciones de cada archivo.</p>'+links([['Imágenes de la primera selección',base+'/CREDITOS.md']])+ordered(Object.keys(P).sort((a,b)=>a.localeCompare(b,'es')).map(k=>{let [u,l,a,c,b]=P[k];return links([[k,l]])+' · '+esc(a||'Wikimedia Commons')+' · '+(b?links([[c,b]]):esc(c))}))]],a==='documentos'?1:a==='archivo'?2:0)}
@@ -24721,7 +26141,7 @@ let i=Math.max(0,C.findIndex(x=>slug(x[1])===a));
 return '<small>Atlas cultural · '+C.length+' fichas</small><h1>Culturas y sitios arqueológicos</h1><div class="layout"><div class="left"><small>Culturas y sitios</small>'+C.map((x,j)=>button(x[1],i===j,'culturas/'+slug(x[1]))).join('')+'</div><section class="panel"><label class="mobile">Elige una cultura<select id="choose">'+C.map((x,j)=>'<option value="culturas/'+slug(x[1])+'" '+(i===j?'selected':'')+'>'+x[1]+'</option>').join('')+'</select></label>'+(i<26||i===29?'<div class="short7">'+link12(D12.cult[i][0],'Ver en la línea de tiempo · '+span12(D12.cult[i]))+'</div>':'')+culture(i)+'<div class="bar">'+(i?refer('culturas/'+slug(C[i-1][1]),'← '+C[i-1][1]):'')+(i<C.length-1?refer('culturas/'+slug(C[i+1][1]),C[i+1][1]+' →'):'')+'</div></section></div>'}
 function culture(i){
 let [n,name,place,theme,detail,lesson]=C[i],r=R[n-1],hua=name==='Huancas',obj=DATA.objects[i];
-return '<small>'+date6(r)+'</small><h2>'+name+'</h2>'+moreCulture(i)+'<div class="pair"><section><ul class="bullets">'+reading('Ubicación',place)+reading('Rasgos principales',theme)+'</ul><h4>Economía y sociedad</h4>'+ordered(hua?['Las comunidades del Mantaro se organizaron antes de la expansión inca.',...splitText(detail)]:[r.b,r.c,...splitText(detail)])+'</section>'+fig(hua?'Huancas':r.visual)+'</div><div class="context"><h3>'+obj[0]+'</h3>'+ordered(obj.slice(1))+'</div><h4>Claves para interpretar la evidencia</h4>'+ordered([lesson,hua?'El escudo representa alianzas y privilegios del periodo colonial. Es posterior a la época preincaica.':r.n,hua?'Los chancas de Andahuaylas y los huancas del Mantaro fueron sociedades diferentes.':r.f])+citeEvent(r)+papers('r',+n)+([19,21,26].includes(+n)?'<section class="cultureDetail">'+entry(R[({19:174,21:175,26:176})[+n]-1])+'</section>':'')+listNav([[evURL(+n),'Ver en la cronología'],...related7(+n),...(name==='Incas'?[['incaico/gobernantes','Gobernantes incas']]:[])],'Seguir leyendo')}
+return '<small>'+date6(r)+'</small><h2>'+name+'</h2>'+moreCulture(i)+'<div class="pair"><section><ul class="bullets">'+reading('Ubicación',place)+reading('Rasgos principales',theme)+'</ul><h4>Economía y sociedad</h4>'+ordered(hua?['Las comunidades del Mantaro se organizaron antes de la expansión inca.',...splitText(detail)]:[r.b,r.c,...splitText(detail)])+'</section>'+fig(hua?'Huancas':r.visual)+'</div><div class="context"><h3>'+obj[0]+'</h3>'+ordered(obj.slice(1))+'</div>'+preview13(i)+'<h4>Claves para interpretar la evidencia</h4>'+ordered([lesson,hua?'El escudo representa alianzas y privilegios del periodo colonial. Es posterior a la época preincaica.':r.n,hua?'Los chancas de Andahuaylas y los huancas del Mantaro fueron sociedades diferentes.':r.f])+citeEvent(r)+papers('r',+n)+([19,21,26].includes(+n)?'<section class="cultureDetail">'+entry(R[({19:174,21:175,26:176})[+n]-1])+'</section>':'')+listNav([[evURL(+n),'Ver en la cronología'],...related7(+n),...(name==='Incas'?[['incaico/gobernantes','Gobernantes incas']]:[])],'Seguir leyendo')}
 function periodIndex(t,g,topics,topic,main,all,isGov,pp){
 let nav=[];
 if(t===4&&!all&&pp.length)nav.push(isGov?[main,'Hitos de este periodo']:[main+'/gobiernos','Gobiernos del periodo ('+termsFor8(pp).length+')']);
@@ -24739,9 +26159,9 @@ function cast(){return '<section class="deep"><small>Expediente · Primer gobier
 
 let saved=[];try{saved=JSON.parse(localStorage.getItem('peru-mis-fichas-v1')||'[]');if(!Array.isArray(saved))saved=[]}catch{}
 function saveBtn(k){return '<button class="save" data-pin="'+k+'" aria-pressed="'+saved.includes(k)+'">'+(saved.includes(k)?'★ Guardado':'☆ Guardar')+'</button>'}
-function savedView(){return '<h1>Mis fichas</h1><p class="note">Guarda hitos, gobernantes incas, mandatos y batallas con la estrella. Esta colección pertenece a este navegador.</p>'+(saved.length?saved.map(k=>{const n=Number(k.slice(1));if(k[0]==='i'&&I[n])return '<div class="pageLine">'+goBtn(I[n][0],incaURL(I[n]))+saveBtn(k)+'</div>';if(k[0]==='b'&&B[n])return '<div class="pageLine">'+goBtn(B[n].title+' · '+B[n].date,'batallas/'+slug(B[n].group)+'/'+slug(B[n].title))+saveBtn(k)+'</div>';return k[0]==='g'&&L[n-1]?gov(L[n-1]):k[0]==='h'&&R[n-1]?entry(R[n-1]):''}).join(''):'<div class="bookBox">Todavía no hay fichas guardadas. Abre una ficha y pulsa ☆ Guardar para volver aquí cuando quieras.</div>')}
+function savedView(){return '<h1>Mis fichas</h1><p class="note">Guarda hitos, gobernantes incas, mandatos, batallas y piezas del museo con la estrella. Esta colección pertenece a este navegador.</p>'+(saved.length?saved.map(k=>{const n=Number(k.slice(1));if(k[0]==='m'){let z=M13.find(x=>x.id===n);return z?'<div class="pageLine">'+goBtn(z.title+' · '+mc13(z),pieceURL13(z))+saveBtn(k)+'</div>':''}if(k[0]==='i'&&I[n])return '<div class="pageLine">'+goBtn(I[n][0],incaURL(I[n]))+saveBtn(k)+'</div>';if(k[0]==='b'&&B[n])return '<div class="pageLine">'+goBtn(B[n].title+' · '+B[n].date,'batallas/'+slug(B[n].group)+'/'+slug(B[n].title))+saveBtn(k)+'</div>';return k[0]==='g'&&L[n-1]?gov(L[n-1]):k[0]==='h'&&R[n-1]?entry(R[n-1]):''}).join(''):'<div class="bookBox">Todavía no hay fichas guardadas. Abre una ficha y pulsa ☆ Guardar para volver aquí cuando quieras.</div>')}
 document.addEventListener('click',e=>{let b=e.target.closest('[data-pin]');if(!b)return;let k=b.dataset.pin;saved=saved.includes(k)?saved.filter(x=>x!==k):[...saved,k];try{localStorage.setItem('peru-mis-fichas-v1',JSON.stringify(saved))}catch{$('notice').textContent='Solo se guardará durante esta sesión.'}if(location.hash==='#guardadas'){render();return}b.outerHTML=saveBtn(k);savedLabel()})
-function findMore(has){let arr=[...more12(has),...I.flatMap((x,j)=>has(x.concat(DATA.inca8[j],look9('i'+j)).join(' '))?[goBtn(x[0]+' · Incas',incaURL(x))]:[]),...timeline.flatMap(r=>has([r.title,r.group,r.place,r.leaders,r.date,r.why,r.how,r.after,r.terrain].join(' '))?[goBtn(r.title+' · '+r.place,'batallas/'+slug(r.group)+'/'+slug(r.title))]:[]),...C.flatMap((r,i)=>has(r.slice(1).concat(DATA.objects[i]).join(' '))?[goBtn(r[1]+' · Cultura','culturas/'+slug(r[1]))]:[]),...authors.flatMap((r,i)=>has(r[0])?[goBtn(r[0],'periodizacion/'+slug(panels[i]))]:[])];return arr.length?'<h3>Accesos directos</h3><div class="quick">'+arr.join('')+'</div>':''}
+function findMore(has){let arr=[...more12(has),...metFind13(has),...I.flatMap((x,j)=>has(x.concat(DATA.inca8[j],look9('i'+j)).join(' '))?[goBtn(x[0]+' · Incas',incaURL(x))]:[]),...timeline.flatMap(r=>has([r.title,r.group,r.place,r.leaders,r.date,r.why,r.how,r.after,r.terrain].join(' '))?[goBtn(r.title+' · '+r.place,'batallas/'+slug(r.group)+'/'+slug(r.title))]:[]),...C.flatMap((r,i)=>has(r.slice(1).concat(DATA.objects[i]).join(' '))?[goBtn(r[1]+' · Cultura','culturas/'+slug(r[1]))]:[]),...authors.flatMap((r,i)=>has(r[0])?[goBtn(r[0],'periodizacion/'+slug(panels[i]))]:[])];return arr.length?'<h3>Accesos directos</h3><div class="quick">'+arr.join('')+'</div>':''}
 let atlasMap=null,play=null;
 function clearAtlas(){clearInterval(play);play=null;if(atlasMap){atlasMap.remove();atlasMap=null}}
 const timeline=B.slice().sort((a,b)=>a.order-b.order);
@@ -25030,7 +26450,7 @@ function line12(a,b){
  for(const [date,title,detail,c] of D12.colonial)if(date===y)body+='<h2>'+title+'</h2><p class="note">'+detail+'</p>'+citation(c);
  if(y===1824)body+=grid12('La ciudad tras la victoria',[card12(D12.ayacucho,'De Huamanga a Ayacucho','1824–1825','La batalla se libró en la pampa de la Quinua. En 1825 un decreto de Bolívar dio a la ciudad de Huamanga el nombre de Ayacucho en conmemoración de la victoria.',evURL(95))],'','Basadre, 1983');
  let cultures=C.flatMap((x,i)=>i<26&&within12(D12.cult[i],y)?[card12(cultureKey(i),x[1],span12(D12.cult[i]),x[2]+'. '+x[3]+'.','culturas/'+slug(x[1]))]:[]);
- body+=grid12('Culturas y sitios contemporáneos',cultures,'','Contreras, 2008 · Samaniego Revatta, 2019');
+ body+=grid12('Culturas y sitios contemporáneos',cultures,'','Contreras, 2008 · Samaniego Revatta, 2019');if(y>=-1200&&y<=1535)body+=period13(y);
  const hit=orderedHistory().filter(r=>within12(r.year12,y)),exact=hit.filter(x=>x.year12[0]===x.year12[1]),broad=hit.filter(x=>x.year12[0]!==x.year12[1]),actions=timeline.filter(x=>yrBattle12(x)===y),notes=D12.notes.filter(x=>x.y===y);
  if(y< -3000)body+=grid12('Primeras poblaciones',hit.map(r=>card12(r.visual,r.title,date6(r),r.b,evURL(R.indexOf(r)+1))),'Las dataciones corresponden a evidencias de ocupación, movilidad o subsistencia. Se desconocen los nombres de sus dirigentes.');
  if(y>=-3000&&exact.length)body+='<h2>Hitos de '+y12(y)+'</h2>'+list12(exact);
@@ -25060,11 +26480,151 @@ function near12(y){
 }
 
 
-function render(){clearAtlas();savedLabel();
+
+const M13=DATA.museum,mc13=x=>C[x.c][1],mk13=x=>slug(mc13(x)),pieceURL13=x=>'museo/pieza/'+x.id;
+const types13=unique(M13.map(x=>x.type)),cult13=unique(M13.map(mc13)).sort((x,y)=>x.localeCompare(y,'es'));
+const metAPI13='https://collectionapi.metmuseum.org/public/collection/v1/objects/';
+const mp13=(x,caption)=>'<a href="#'+pieceURL13(x)+'" class="piece13"><div class="mat13"><img loading="lazy" src="'+x.image+'" alt="'+esc(x.title)+'"></div><div class="ticket13"><small>'+mc13(x)+'</small><strong>'+esc(x.title)+'</strong><span>'+esc(caption||x.dates)+'</span></div></a>';
+function metFind13(has){
+ let entries=M13.filter(x=>has([mc13(x),x.title,x.material,x.about,x.inventory,x.loc].join(' '))).map(x=>goBtn(x.title+' · '+mc13(x),pieceURL13(x)));
+ if(has('Museo de arte andino · The Metropolitan Museum of Art'))entries.unshift(goBtn('Museo de arte andino','museo'));
+ return entries
+}
+function strip13(items,url,title,call){
+ return '<section class="preview13"><div class="mh13"><h3>'+title+'</h3>'+refer(url,call+' →')+'</div><div class="row13">'+items.slice(0,3).map(x=>mp13(x)).join('')+'</div></section>'
+}
+function preview13(i){
+ let a=M13.filter(x=>x.c===i);
+ return a.length?strip13(a,'museo/'+mk13(a[0]),'Piezas del museo','Ver la colección ('+a.length+')'):''
+}
+function period13(y){
+ let v=M13.filter(x=>within12(x.range,y));
+ if(!v.length)return '';
+ let picks=unique(v.map(x=>x.c)).map(i=>v.find(x=>x.c===i));
+ return strip13(picks,'museo/fecha/'+y,'Piezas de este periodo','Ver selección ('+v.length+')')
+}
+function options13(v,items,label){
+ return '<option value="todo">'+label+'</option>'+items.map(x=>'<option value="'+slug(x)+'" '+(v===slug(x)?'selected':'')+'>'+x+'</option>').join('')
+}
+function gallery13(a,b,sort){
+ let y=a==='fecha'?Number(b):0,byYear=Number.isInteger(y)&&y&&M13.some(x=>within12(x.range,y));
+ let culture=cult13.find(x=>slug(x)===a),material=types13.find(x=>slug(x)===b);
+ let items=M13.filter(x=>byYear?within12(x.range,y):(!culture||mc13(x)===culture)&&(!material||x.type===material));
+ if(sort==='fecha')items.sort((x,z)=>x.range[0]-z.range[0]);
+ if(sort==='nombre')items.sort((x,z)=>x.title.localeCompare(z.title,'es'));
+ let intro='<div class="museum13"><div class="mIntro13"><div><small>Colección del Perú · The Metropolitan Museum of Art</small><h1>'+(byYear?'Piezas de la época de '+y12(y):'Museo de arte andino')+'</h1><p>'+(byYear?'La fecha elegida cae dentro de la datación estimada de cada pieza. El museo puede usar fechas diferentes de las que delimitan una cultura en la guía.':'Explora '+M13.length+' piezas de '+cult13.length+' culturas. Abre una imagen para descubrir cómo se hizo, qué detalles conserva y qué sabemos de su uso.')+'</p></div><div class="mex13">'+refer('museo/comparar/309386/316433','Comparar dos piezas')+'</div></div>';
+ let controls=byYear?'<div class="short7">'+link12(y,'Volver al año '+y12(y))+refer('museo','Ver todo el museo')+'</div>':'<div class="filter13"><label>Cultura<select id="culture13">'+options13(a,cult13,'Todas')+'</select></label><label>Material<select id="type13">'+options13(b,types13,'Todos')+'</select></label><label>Orden<select id="sort13">'+options13(sort,['Fecha','Nombre'],'Destacadas')+'</select></label>'+refer('museo','Restablecer')+'</div>';
+ return intro+controls+'<div class="bar13"><b role="status">'+items.length+(items.length===1?' pieza':' piezas')+'</b>'+(culture?refer('culturas/'+slug(culture),'Estudiar '+culture+' →'):refer('referencias/museo','Fichas originales y créditos'))+'</div>'+(items.length?'<div class="grid13">'+items.map(x=>mp13(x)).join('')+'</div>':'<p class="note">Esta selección aún no incluye piezas con esa combinación. '+refer('museo/'+a,'Ver todos los materiales de '+culture)+'</p>')+'<p class="rights13">Imágenes de dominio público · The Metropolitan Museum of Art, Nueva York. '+refer('referencias/museo','Créditos de la colección')+'</p></div>'
+}
+function size13(d){
+ let keys={Height:'Alto',Width:'Ancho',Length:'Largo',Depth:'Fondo',Diameter:'Diámetro',Thickness:'Grosor'};
+ return Object.entries(keys).filter(([k])=>Number.isFinite(d?.[k])&&d[k]>0).map(([k,n])=>n+' '+d[k].toLocaleString('es-PE',{maximumFractionDigits:1}).replace('.',',')+' cm').join(' · ')
+}
+const info13=x=>'<dl class="info13">'+[['Cultura',refer('culturas/'+mk13(x),mc13(x))],['Datación',x.dates],['Material',x.material],['Procedencia',x.loc],['Medidas',size13(x.dim)],['Inventario',esc(x.inventory)]].filter(z=>z[1]).map(([k,v])=>'<div><dt>'+k+'</dt><dd>'+v+'</dd></div>').join('')+'</dl>';
+const cite13=x=>citation('The Metropolitan Museum of Art, '+H[x.ref][1]);
+function photo13(x,main=false){
+ return '<figure class="photo13"><a href="'+x.image+'" aria-label="Ampliar imagen de '+esc(x.title)+'"><img '+(main?'id="main13" fetchpriority="high" ':'loading="lazy" ')+'src="'+x.image+'" alt="'+esc(x.title)+'"></a><figcaption>'+mc13(x)+' · '+esc(x.inventory)+' · The Metropolitan Museum of Art</figcaption></figure>'
+}
+const pairs13=[
+ [309386,316433,'Objetos que suenan','¿Qué hace sonar cada pieza al moverla? Sigue el camino del aire en la botella vicús y localiza la cámara oculta del vaso sicán.'],
+ [313364,313405,'Arañas en el oro','¿Qué cambia entre las narigueras salinar y moche? Fíjate en el espacio entre las patas y en los materiales que rodean a cada araña.'],
+ [312671,314353,'Dos túnicas wari','Compara los límites de cada dibujo. ¿Cómo cambia la imagen cuando el color se obtiene al tejer o al teñir por ataduras?'],
+ [310662,310619,'Del barro a la plata','¿Cómo viajó el asa estribo de una botella cupisnique a una pieza chimú? Compara las formas y las fechas de las dos obras.'],
+ [308455,308571,'Dos picos y un puente','Los artesanos paracas y nasca conservaron una forma semejante. Compara las figuras modeladas con los animales pintados y busca el puente entre los picos.']
+];
+function compare13(x,z){
+ let picks=(el,index)=>'<label>Obra '+index+'<select id="compare13'+index+'">'+M13.slice().sort((a,b)=>mc13(a).localeCompare(mc13(b),'es')).map(m=>'<option value="'+m.id+'" '+(m===el?'selected':'')+'>'+mc13(m)+' · '+esc(m.title)+'</option>').join('')+'</select></label>';
+ let one=(el,i)=>'<section>'+picks(el,i)+photo13(el)+'<h2>'+refer(pieceURL13(el),esc(el.title))+'</h2>'+info13(el)+'<p>'+esc(el.about)+'</p>'+cite13(el)+'</section>';
+ let prompt=pairs13.find(([a,b])=>[a,b].includes(x.id)&&[a,b].includes(z.id))?.[3];
+ let chooser=pairs13.map(([a,b,label])=>refer('museo/comparar/'+a+'/'+b,label)).join('');
+ return '<div class="museum13"><div class="crumbs">'+refer('museo','← Museo')+'</div><h1>Comparar dos piezas</h1><div class="short7">'+chooser+'</div>'+(prompt?'<p class="prompt13">'+prompt+'</p>':'')+'<p class="note">Las fotografías tienen escalas distintas. Consulta las medidas para comparar el tamaño real.</p><div class="compare13">'+one(x,1)+one(z,2)+'</div></div>'
+}
+function exhibit13(x){
+ let pool=M13.filter(z=>z.c===x.c),next=pool[(pool.indexOf(x)+1)%pool.length],alt=M13.find(y=>pairs13.some(([a,b])=>(a===x.id&&b===y.id)||(b===x.id&&a===y.id)))||M13.find(y=>y.c!==x.c&&y.type===x.type)||M13.find(y=>y!==x);
+ let link='museo/comparar/'+x.id+'/'+alt.id;
+ const midway=Math.round((x.range[0]+x.range[1])/2)||1;
+ return '<div class="museum13"><div class="pageLine"><div class="crumbs">'+refer('museo','Museo')+' / '+refer('museo/'+mk13(x),mc13(x))+'</div>'+saveBtn('m'+x.id)+'</div><div class="exhibit13"><div>'+photo13(x,true)+'<div id="angles13" aria-label="Vistas de la pieza"></div><div class="service13" id="service13" data-piece="'+x.id+'" role="status">Consultando el catálogo del museo…</div></div><section><small>'+mc13(x)+' · '+x.dates+'</small><h1>'+esc(x.title)+'</h1><ul class="bullets"><li>'+esc(x.about)+'</li><li><b>Para observar. </b>'+esc(x.observe)+'</li></ul>'+cite13(x)+info13(x)+'<div class="short7">'+refer(link,'Comparar con otra pieza')+link12(midway,'Ver el periodo en la línea de tiempo')+refer('referencias/museo/'+x.id,'Créditos y ficha original')+'</div></section></div>'+strip13(pool.filter(y=>y!==x),'museo/'+mk13(x),'Más de esta cultura','Ver todas')+'<div class="short7">'+refer('museo','← Volver al museo')+refer(pieceURL13(next),'Siguiente pieza →')+'</div></div>'
+}
+function museum13(a,b,id){
+ let find=k=>M13.find(x=>x.id===Number(k));
+ if(a==='pieza'&&find(b))return exhibit13(find(b));
+ if(a==='comparar'){let x=find(b)||M13[0],z=find(id);return compare13(x,z&&z!==x?z:M13.find(y=>y!==x))}
+ return gallery13(a,b,id)
+}
+function credits13(b){
+ let focus=M13.find(x=>x.id===+b);
+ let pool=focus?[focus]:M13.slice().sort((a,b)=>mc13(a).localeCompare(mc13(b),'es'));
+ return '<div class="museum13"><div class="crumbs">'+refer('referencias','Referencias')+' / '+refer('museo','Museo de arte andino')+'</div><h1>Fichas y créditos del museo</h1><p class="note">The Metropolitan Museum of Art, Nueva York. Las fotografías de esta selección son de dominio público. Las fechas provienen del catálogo y pueden diferir de los límites generales de cada cultura. Los títulos y las notas en español son adaptaciones para esta guía.</p>'+links([['Acceso abierto del museo','https://www.metmuseum.org/hubs/open-access'],['Documentación de la colección','https://metmuseum.github.io/']])+'<ul class="credits13">'+pool.map(x=>'<li><div>'+refer(pieceURL13(x),esc(x.title))+' · '+mc13(x)+'<p>'+esc(H[x.ref][0])+' ('+H[x.ref][1]+'). <i>'+esc(H[x.ref][2])+'</i> '+esc(x.credit)+'</p>'+links([['Ficha original',H[x.ref][3]],['Registro del museo',metAPI13+x.id]])+'</div></li>').join('')+'</ul>'+(focus?refer('referencias/museo','Todas las obras de la selección'):'')+'</div>'
+}
+
+const metCache13=new Map();
+let metRequest13;
+function stop13(){
+ if(metRequest13){metRequest13.abort();metRequest13=null}
+}
+function urlMet13(s){return typeof s==='string'&&/^https:\/\/images\.metmuseum\.org\/CRDImages\/[a-z0-9_-]+\/(?:original|web-large)\/[^\/?#]+\.jpe?g$/i.test(s)}
+async function live13(x){
+ const node=$('service13'),angles=$('angles13'),img=$('main13');
+ if(!node||!angles||!img)return;
+ stop13();
+ const request=new AbortController();metRequest13=request;
+ const timeout=setTimeout(()=>request.abort(),7500),active=()=>metRequest13===request&&node===$('service13');
+ try{
+ let data=metCache13.get(x.id);
+ if(!data){
+ let reply=await fetch(metAPI13+x.id,{credentials:'omit',referrerPolicy:'no-referrer',signal:request.signal});
+ if(!reply.ok)throw Error();
+ let r=await reply.json();
+ if(!active())return;
+ if(r.objectID!==x.id||r.isPublicDomain!==true||r.country!=='Peru'||r.accessionNumber!==x.inventory||!Array.isArray(r.additionalImages))throw Error();
+ let url=r.primaryImage?.split('/').at(-1),images=unique(r.additionalImages.filter(urlMet13).filter(p=>p.split('/').at(-1)!==url)).slice(0,10);
+ data={images,exhibit:typeof r.GalleryNumber==='string'&&/^[0-9]{1,4}[a-z]?$/i.test(r.GalleryNumber)?r.GalleryNumber:'',title:typeof r.title==='string'?r.title.slice(0,160):''};
+ metCache13.set(x.id,data);
+ }
+ if(!active())return;
+ let sources=[x.image,...data.images],step=0;
+ let message='Catálogo del Met'+(data.title?' · '+data.title:'')+(data.exhibit?' · Sala '+data.exhibit:'');
+ node.textContent=message;
+ if(sources.length===1)return;
+ angles.innerHTML=sources.map((src,i)=>'<button type="button" aria-pressed="'+(i===0)+'" data-angle="'+i+'">'+(i?'Vista '+(i+1):'Principal')+'</button>').join('');
+ angles.onclick=event=>{
+ let b=event.target.closest('[data-angle]');if(!b||!active())return;
+ let i=+b.dataset.angle,src=sources[i],s=++step;
+ if(!src)return;
+ let next=new Image();node.textContent='Cargando fotografía…';
+ next.onload=()=>{
+ if(!active()||s!==step)return;
+ img.src=next.src;img.alt=x.title+(i?' · Vista '+(i+1):'');img.parentElement.href=next.src;node.textContent=message;
+ for(let opt of angles.querySelectorAll('button'))opt.setAttribute('aria-pressed',String(opt===b))
+ };
+ next.onerror=()=>{if(!active()||s!==step)return;if(next.src.includes('/web-large/')&&src.includes('/original/')){next.src=src;return}node.textContent='No se pudo abrir esta vista. La fotografía principal sigue disponible.'};
+ next.referrerPolicy='no-referrer';next.src=src.replace('/original/','/web-large/');
+ }
+ }catch(err){
+ if(!active())return;
+ node.innerHTML='Se muestra la copia guardada. <button type="button">Reintentar consulta al Met</button>';
+ node.querySelector('button').onclick=()=>{node.textContent='Consultando el catálogo…';live13(x)};
+ }finally{clearTimeout(timeout)}
+}
+function connect13(){
+ if($('culture13')){
+ let update=()=>go('museo/'+$('culture13').value+'/'+$('type13').value+'/'+$('sort13').value);
+ for(let id of ['culture13','type13','sort13'])$(id).onchange=update;
+ }
+ if($('compare131')){
+ let a=$('compare131'),b=$('compare132');
+ let prev=[a.value,b.value];
+ a.onchange=b.onchange=e=>{if(a.value===b.value){if(e.target===a)b.value=prev[0];else a.value=prev[1]}go('museo/comparar/'+a.value+'/'+b.value)}
+ }
+ if($('service13')){let x=M13.find(u=>u.id===+$('service13').dataset.piece);if(x)live13(x)}
+}
+
+
+function render(){stop13();clearAtlas();savedLabel();
 let [s,a,b,id]=location.hash.slice(1).split('/'),t=Math.max(0,slugs.indexOf(s)),q=norm($('q').value.trim()),out='',groups=group(t),g=groups.find(x=>slug(x)===a)||groups[0],main=slugs[t]+'/'+slug(g||''),all=t===4&&a==='gobiernos',isGov=t===4&&(all||b==='gobiernos');
-$('tabs').innerHTML=[0,8,1,2,3,4,5,6,7].map(i=>button(tabs[i],i===t&&!q&&s!=='cronologia'&&s!=='guardadas',i===0?'periodizacion/comparar-etapas':slugs[i])).join('');
+$('tabs').innerHTML=[0,8,1,2,3,4,5,9,6,7].map(i=>button(tabs[i],i===t&&!q&&s!=='cronologia'&&s!=='guardadas',i===0?'periodizacion/comparar-etapas':slugs[i])).join('');
 if(q){let has=v=>norm(v).includes(q),rr=R.filter(r=>has([r.d,r.title,r.b,r.c,study.filter(x=>x.r===R.indexOf(r)+1).map(x=>[x.title,x.x,x.y].join(' ')).join(' '),r.n,r.f,r.g,r.h,r.title.includes('anarquía')?DATA.anarchy.flat().join(' '):''].join(' '))),ll=L.filter(r=>has([r.name,r.dates,r.msg,r.cat,study.filter(x=>x.g===r.id).map(x=>[x.title,x.x,x.y].join(' ')).join(' '),...r.more,...r.extra,r.register,r.doc?.[0],owner8.get(r.id).story,owner8.get(r.id).title,look9(r.id),r.id===49?DATA.castilla.flat().join(" "):""].join(' ')));out='<h2>Resultados de búsqueda</h2>'+findMore(has)+tools(rr.length+' hitos · '+termsFor8(ll).length+' fichas de gobierno')+(ll.length?'<h3>Gobiernos</h3>'+(shortIndex(ll)+(ll.length<=5?ll.map(x=>gov(x)).join(''):'')):'')+(rr.length?'<h3 class="block">Hitos y apuntes</h3>'+(rr.length>5?index7(rr.sort(eventOrder)):rr.sort(eventOrder).map(x=>entry(x)).join('')):'')+(!rr.length&&!ll.length&&!findMore(has)?'<p class="empty">Prueba otro nombre, fecha o tema.</p>':'')}
-else if(s==='linea')out=line12(a,b);else if(s==='cronologia')out=moments(a,b);else if(t===5&&a==='comparar')out=matchCultures(b,id);else if(id&&/^h[0-9]+$/.test(id)&&R[+id.slice(1)-1]&&evURL(+id.slice(1))===location.hash.slice(1))out=oneMoment(R[+id.slice(1)-1]);else if(t>=1&&t<=4&&!a)out=overview7(t);else if(s==='guardadas')out=savedView();else if(t===2&&a==='gobernantes')out=!b?incaGallery8():incas(b);else if(t===4&&a==='comparar')out=compare(b,id);else if(isGov){let roster=L.filter(x=>all||x.cat===g),item=roster.find(x=>'g'+x.id===id);out=item?term8(item,location.hash.split('/')[4]):directory8(roster,all)}else if(t===0&&a==='paginas')out=pageGuide(b);else if(t===5)out=cultures(a);else if(t===6)out=battlePage(a,b);else if(t===7)out=bib(a,b);else if(t===0)out=intro(Math.max(0,panels.findIndex(n=>slug(n)===a)),!a)+(!a?coverCredits():'');
+else if(s==='museo')out=museum13(a,b,id);else if(s==='linea')out=line12(a,b);else if(s==='cronologia')out=moments(a,b);else if(t===5&&a==='comparar')out=matchCultures(b,id);else if(id&&/^h[0-9]+$/.test(id)&&R[+id.slice(1)-1]&&evURL(+id.slice(1))===location.hash.slice(1))out=oneMoment(R[+id.slice(1)-1]);else if(t>=1&&t<=4&&!a)out=overview7(t);else if(s==='guardadas')out=savedView();else if(t===2&&a==='gobernantes')out=!b?incaGallery8():incas(b);else if(t===4&&a==='comparar')out=compare(b,id);else if(isGov){let roster=L.filter(x=>all||x.cat===g),item=roster.find(x=>'g'+x.id===id);out=item?term8(item,location.hash.split('/')[4]):directory8(roster,all)}else if(t===0&&a==='paginas')out=pageGuide(b);else if(t===5)out=cultures(a);else if(t===6)out=battlePage(a,b);else if(t===7)out=bib(a,b);else if(t===0)out=intro(Math.max(0,panels.findIndex(n=>slug(n)===a)),!a)+(!a?coverCredits():'');
 else{
 let rows=R.filter(r=>r.tab===t&&r.g===g).sort(eventOrder),topics=unique(rows.map(r=>r.h)),topic=topics.find(x=>slug(x)===b),pp=L.filter(x=>all||x.cat===g);
 let left=groups.map(n=>[n,slugs[t]+'/'+slug(n)]);if(t===4)left.unshift(['Todos los gobiernos','republica/gobiernos']);
