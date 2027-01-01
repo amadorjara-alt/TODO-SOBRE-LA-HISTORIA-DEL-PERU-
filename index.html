@@ -17818,22 +17818,22 @@ header,main,footer{width:92%}header .brand{font-size:14px;gap:6px;letter-spacing
    "https://www3.congreso.gob.pe/Docs/comisionbicentenario/libro/08/files/basic-html/page12.html"
   ],
   [
-   "Colaboradores de Wikipedia",
-   "s. f.-a",
-   "Virrey del Perú. Relación cronológica de virreyes y gobiernos interinos.",
-   "https://es.wikipedia.org/wiki/Virrey_del_Per%C3%BA"
+   "Fuentes, M. A.",
+   "1858",
+   "Estadística general de Lima. Cuadro de gobernadores y virreyes. Biblioteca Nacional del Perú, primera parte.",
+   "https://memoriaypapel.bnp.gob.pe/items/40e4aa6e-e57e-4a8b-8dc6-2e833a16363d?origin=internal"
   ],
   [
-   "Colaboradores de Wikipedia",
-   "s. f.-b",
-   "Anexo. Reyes de España.",
-   "https://es.wikipedia.org/wiki/Anexo:Reyes_de_Espa%C3%B1a"
+   "Instituto Geográfico Nacional de España",
+   "2023",
+   "Referencias históricas. En España en mapas. Una síntesis geográfica, sección III, Historia (cap. 6). Centro Nacional de Información Geográfica.",
+   "https://www.ign.es/web/resources/acercaDe/libDigPub/06_Referencias_historicas_2020_20230601.pdf#page=26"
   ],
   [
-   "Colaboradores de Wikipedia",
-   "s. f.-c",
-   "Anexo. Incas del Tahuantinsuyo.",
-   "https://es.wikipedia.org/wiki/Anexo:Incas_del_Tahuantinsuyo"
+   "Eggers Brass, T., y Gallego, M.",
+   "2009",
+   "Historia II. América indígena y la expansión europea (2.ª ed.). Maipue. Capítulo 1, cuadro «Cronología incaica».",
+   "https://maipue.com.ar/producto/historia-ii-america-indigena-y-la-expansion-europea/"
   ],
   [
    "Altolaguirre y Duvale, Á. de (Ed.)",
@@ -18386,6 +18386,18 @@ header,main,footer{width:92%}header .brand{font-size:14px;gap:6px;letter-spacing
    "s. f.-av",
    "Arm bands. Chavín, 2003.274a, b.",
    "https://www.metmuseum.org/art/collection/search/319265"
+  ],
+  [
+   "Costa Vigo, L. M.",
+   "2022",
+   "Historia del virreinato peruano. Virreyes y redes de poder. En E. J. Luque Azcona y L. Pérez Miguel (Eds.), Historia, patrimonio e identidades. Unidad II. Instituto Riva-Agüero, PUCP y Editorial Universidad de Sevilla.",
+   "https://ira.pucp.edu.pe/wp-content/uploads/2023/03/historia_patrimonio_e_identidades.pdf#page=37"
+  ],
+  [
+   "Serrano Daura, J.",
+   "2018",
+   "Carlos I y la Corona de Aragón. Revista de Dret Històric Català, 17, 119–172. DOI 10.2436/20.3004.01.115.",
+   "https://publicacions.iec.cat/repository/pdf/00000514/00000087.pdf#page=121"
   ]
  ],
  "research": [
@@ -26417,11 +26429,23 @@ function rows12(rows){
 
 const directory12=[['consulta','Por año'],['virreyes','Virreyes'],['reyes','Reyes'],['interinos','Otros mandos'],['tratados','Tratados y acuerdos'],['instituciones','Instituciones'],['decisiones','Decisiones']];
 function guides12(a,y){return '<nav class="sections8 tabs12" aria-label="Explorar la línea de tiempo">'+directory12.map(([k,n])=>'<a href="#linea/'+(k==='consulta'?y:k)+'" '+(a===k?'aria-current="page"':'')+'>'+n+'</a>').join('')+'<a href="#cronologia">Todos los hitos</a></nav>'}
+function colonialCite14(group){
+ return (group==='vir'?'Contreras, 2009, 2010':'Samaniego Revatta, 2019')+' · Fuentes, 1858 · Costa Vigo, 2022'
+}
+function crownCite14(y){
+ return 'Instituto Geográfico Nacional de España, 2023'+(y==null||y<=1556?' · Serrano Daura, 2018':'')
+}
+function incaCite14(y){
+ const refs=['Samaniego Revatta, 2019','Rostworowski de Diez Canseco, 1953'];
+ if(y<=1493)refs.push('Eggers Brass y Gallego, 2009');
+ if(y>=1533)refs.push('Amado Gonzales, s. f.');
+ return refs.join(' · ')
+}
 function desk12(a,b){
  let royal=({virreyes:'vir',reyes:'king',interinos:'others'})[a],title=directory12.find(x=>x[0]===a)[1];
  if(royal){
  let arr=D12[royal],txt=royal==='king'?'Los intervalos indican los años que coinciden con la presencia española en el Perú. En 1724, Felipe V volvió al trono tras la muerte de Luis I.':royal==='vir'?'Se distinguen los dos mandatos de Diego Morcillo. Durante las vacancias, la Audiencia u otras autoridades podían asumir el despacho.':'Gobernadores, presidencias de la Audiencia, autoridades enfrentadas y resistencia del Callao. Las jurisdicciones y la duración del poder efectivo variaron.';
- return '<h1>'+({vir:'Virreyes del Perú',king:'La Corona española',others:'Gobernadores e interinatos'})[royal]+'</h1><p class="note">'+txt+' Selecciona un nombre para consultar su primer año en este recorrido.</p>'+grid12(span12([arr[0][0],arr.at(-1)[1]===1813?1824:arr.at(-1)[1]]),arr.map(x=>imperial12(x,true)),'',royal==='king'?'Colaboradores de Wikipedia, s. f.-b':'Contreras, 2009, 2010 · Colaboradores de Wikipedia, s. f.-a');
+ return '<h1>'+({vir:'Virreyes del Perú',king:'La Corona española',others:'Gobernadores e interinatos'})[royal]+'</h1><p class="note">'+txt+' Selecciona un nombre para consultar su primer año en este recorrido.</p>'+grid12(span12([arr[0][0],arr.at(-1)[1]===1813?1824:arr.at(-1)[1]]),arr.map(x=>imperial12(x,true)),'',royal==='king'?crownCite14():colonialCite14(royal));
  }
  let [,heading,k]=topics12.find(x=>x[0]===a),rows=D12.notes.filter(x=>x.k===k),times=[[1821,1844],[1845,1878],[1879,1899],[1900,1929],[1930,1967],[1968,1999],[2000,2026]].filter(([x,z])=>rows.some(n=>within12([x,z],n.y))),range=times.find(x=>x[0]===+b)||times[0];
  return '<h1>'+heading+'</h1><p class="note">'+rows.length+' apuntes en orden cronológico. El nombre de cada gobernante abre la ficha de su mandato.</p>'+selection8('linea/'+a,times.map(v=>[String(v[0]),span12(v)]),String(range[0]))+'<ul class="stream12">'+rows.filter(x=>within12(range,x.y)).map(x=>note12(x,'index')).join('')+'</ul>'
@@ -26441,10 +26465,10 @@ function line12(a,b){
  if(y===1836)body+='<p class="note">Orbegoso mantuvo su alianza con Santa Cruz después de perder el control de Lima en 1835. La derrota de Salaverry en Socabaya abrió paso a la organización de la Confederación.</p>'+citation('Basadre, 1983');
  if(y>=1200&&y<=1572){
  let incs=I.flatMap((x,i)=>within12(D12.inca[i],y)?[card12(x[8]||x[0],x[0],(i<14?'Hacia ':'')+span12(D12.inca[i]),x[3]+'. '+splitText(x[4])[0],incaURL(x),'<div class="go12">'+refer(incaURL(x),'Vida, obras y sucesión')+'</div>')]:[]);
- body+=grid12('Incas y sucesiones',incs,y<=1438?'El nombre asociado al año elegido es una hipótesis cronológica. Los retratos se pintaron siglos después.':'','Samaniego Revatta, 2019 · Rostworowski de Diez Canseco, 1953 · Colaboradores de Wikipedia, s. f.-c')
+ body+=grid12('Incas y sucesiones',incs,y<=1438?'El nombre asociado al año elegido es una hipótesis cronológica. Los retratos se pintaron siglos después.':'',incaCite14(y))
  }
  if(y>=1532&&y<=1826){
- for(let [k,title,ref] of [['vir','Virreinato del Perú','Contreras, 2009, 2010 · Colaboradores de Wikipedia, s. f.-a'],['others','Otros mandos y autoridades','Samaniego Revatta, 2019 · Colaboradores de Wikipedia, s. f.-a'],['king','Corona española','Colaboradores de Wikipedia, s. f.-b']]){
+ for(let [k,title,ref] of [['vir','Virreinato del Perú',colonialCite14('vir')],['others','Otros mandos y autoridades',colonialCite14('others')],['king','Corona española',crownCite14(y)]]){
  body+=grid12(title,D12[k].filter(x=>within12(x,y)).map(x=>imperial12(x)),k==='king'?'Años de cada reinado que coinciden con la presencia española en el Perú.':'',ref)}
  }
  for(const [date,title,detail,c] of D12.colonial)if(date===y)body+='<h2>'+title+'</h2><p class="note">'+detail+'</p>'+citation(c);
